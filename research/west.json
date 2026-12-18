@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "ahilyanagar",
+    "name": "Ahilyanagar",
+    "state": "Maharashtra",
+    "region": "west",
+    "lat": 19.0948,
+    "lng": 74.748,
+    "kind": "official",
+    "summary": "Founded as Ahmednagar in 1494 by Ahmad Nizam Shah I near the older settlement of Bhingar, the city and district were officially renamed Ahilyanagar by Maharashtra in October 2024.",
+    "why": "The 2024 renaming honors Ahilyabai Holkar, the 18th-century ruler of the Holkar state who was born at Chondi in the district, replacing the 15th-century dynastic name Ahmednagar.",
+    "phonetics": "Ahmednagar or Ahmadnagar and Ahilyanagar are different commemorative names, not alternate pronunciations of one word. The new name retains the common -nagar town suffix and honors Ahilyabai Holkar.",
+    "timeline": [
+      {
+        "era": "1494–2024",
+        "name": "Ahmednagar / Ahmadnagar",
+        "note": "Named after Ahmad Nizam Shah I, founder of the Nizam Shahi dynasty of the Deccan."
+      },
+      {
+        "era": "October 2024",
+        "name": "Ahilyanagar",
+        "note": "Maharashtra's General Administration Department (4 Oct 2024) and Revenue & Forests Gazette Notification (8 Oct 2024) officially renamed the city, village, taluka, sub-division, and district."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Maharashtra Government Gazette Extraordinary · Oct 8, 2024 (PDF)",
+        "url": "https://cdn.s3waas.gov.in/s345fbc6d3e05ebd93369ce542e8f2322d/uploads/2025/01/2025012156.pdf"
+      },
+      {
+        "label": "Britannica · Ahilyanagar",
+        "url": "https://www.britannica.com/place/Ahilyanagar"
+      },
+      {
+        "label": "Indian Express · Cabinet approval for Ahilyanagar (2024)",
+        "url": "https://indianexpress.com/article/cities/mumbai/maharashtra-ahmednagar-ahilyanagar-velha-tehsil-rajgad-9212357/"
+      }
+    ]
+  },
+  {
+    "id": "chandrapur",
+    "name": "Chandrapur",
+    "state": "Maharashtra",
+    "region": "west",
+    "lat": 19.9615,
+    "lng": 79.2961,
+    "kind": "official",
+    "summary": "Known officially as Chanda during the Gond, Maratha, and British colonial periods, the city and district reverted to Chandrapur around 1964.",
+    "why": "Colonial administration standardized the shortened form Chanda; post-independence Maharashtra restored the longer Sanskritic form Chandrapur, while district accounts preserve older traditional names as legend rather than verified administrative stages.",
+    "phonetics": "Chanda and Chandrapur are related names in local historical accounts, but whether the shorter form preceded or condensed the longer one remains uncertain. The modern spelling makes the -pur suffix explicit.",
+    "timeline": [
+      {
+        "era": "Medieval & British period",
+        "name": "Chanda",
+        "note": "Form used under Gond kings, Maratha rule, and British colonial district administration from 1854 onward."
+      },
+      {
+        "era": "c. 1964",
+        "name": "Chandrapur",
+        "note": "Maharashtra officially changed the city and district name from Chanda back to Chandrapur."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Chandrapur District · History",
+        "url": "https://chanda.nic.in/en/history/"
+      },
+      {
+        "label": "Zilla Parishad Chandrapur · Panchayat Samiti Chandrapur",
+        "url": "https://zpchandrapur.maharashtra.gov.in/en/panchayat-samiti-chandrapur/"
+      }
+    ]
+  },
+  {
+    "id": "solapur",
+    "name": "Solapur",
+    "state": "Maharashtra",
+    "region": "west",
+    "lat": 17.6599,
+    "lng": 75.9064,
+    "kind": "language",
+    "summary": "Inscriptions record medieval names from Sonnalage to Sonalpur before evolving into Solapur, which British administrators rendered Sholapur.",
+    "why": "The district history contrasts the popular 'sixteen villages' (sola-pur) folk etymology with Kalachuri, Yadava, and Sultanate inscriptions showing gradual phonetic contraction from Sonnalage/Sonalpur to Solapur, alongside colonial anglicisation as Sholapur.",
+    "phonetics": "Sholapur is an older English spelling of Solapur. The relationship between medieval Sonnalage, Sonalpur, and modern Solapur is documented through different forms, while the popular “sixteen villages” explanation is a folk etymology rather than a dated stage.",
+    "timeline": [
+      {
+        "era": "Kalachuri & Yadava eras",
+        "name": "Sonnalage / Sonnalagi",
+        "note": "Attested in inscriptions of Shivayogi Shri Siddheshwar from the Kalachuri period through Yadava rule."
+      },
+      {
+        "era": "Post-Yadava & Sultanate period",
+        "name": "Sonalipur / Sonalpur / Sandalpur",
+        "note": "Recorded in a Shaka 1238 (1316 CE) Sanskrit inscription at Kamati and in Solapur Fort inscriptions."
+      },
+      {
+        "era": "British era",
+        "name": "Sholapur",
+        "note": "Anglicised pronunciation and administrative spelling used during colonial rule."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Solapur",
+        "note": "Standard official Marathi and English spelling."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Solapur District · History",
+        "url": "https://solapur.gov.in/en/history/"
+      },
+      {
+        "label": "Solapur Municipal Corporation · City History",
+        "url": "https://www.solapurcorporation.gov.in/smc/solapur_city_english"
+      }
+    ]
+  },
+  {
+    "id": "thane",
+    "name": "Thane",
+    "state": "Maharashtra",
+    "region": "west",
+    "lat": 19.2183,
+    "lng": 72.9781,
+    "kind": "official",
+    "summary": "The Konkan center appears as Sthanaka in older accounts and Thana in British records; Thane is the modern Marathi-based English spelling. A precise citywide change date is not confirmed by the cited sources.",
+    "why": "Thane aligns English writing with the Marathi form ठाणे. Inscriptions associate the older center with Sthanaka, while Thana is common in colonial records; the cited material does not confirm a single 1996 municipal notification.",
+    "phonetics": "Thana is an older English spelling, while Thane follows Marathi usage more closely. Older Sthanaka refers to the same regional center in historical accounts, but the available sources do not establish a precise date for a citywide English spelling change.",
+    "timeline": [
+      {
+        "era": "11th century (1078 CE inscription)",
+        "name": "Sri Sthanaka",
+        "note": "Shilahara-era copper plate found near Thane Fort addresses the residents of Sri Sthanaka; Marco Polo (1290) and Ibn Battuta later noted the port as Tana / Kukin Tana."
+      },
+      {
+        "era": "British colonial era",
+        "name": "Thana",
+        "note": "Anglicised spelling used in Bombay Presidency administration and railway records."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Thane",
+        "note": "Current official spelling aligned with Marathi usage; a single citywide notification year is not established here."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Britannica · Thane",
+        "url": "https://www.britannica.com/place/Thane-India"
+      },
+      {
+        "label": "Thane District · History of Collectors",
+        "url": "https://thane.nic.in/en/history/"
+      }
+    ]
+  },
+  {
+    "id": "nashik",
+    "name": "Nashik",
+    "state": "Maharashtra",
+    "region": "west",
+    "lat": 19.9975,
+    "lng": 73.7898,
+    "kind": "historical",
+    "summary": "Associated in epic tradition with Panchavati and Janasthana, the city was called Gulshanabad under Mughal rule before returning to Nasik/Nashik.",
+    "why": "Mughal administrators named the province and city Gulshanabad ('city of gardens/roses') from the late 15th century onward, and Maratha Peshwa control restored the older local name before British capture in 1818, with English spelling later shifting from Nasik to Nashik.",
+    "phonetics": "Nasik and Nashik are alternate Roman spellings of the Marathi name. Gulshanabad was a separate Mughal-era designation, while Panchavati and Janasthana refer to sacred local geography and should not be read as simple phonetic ancestors.",
+    "timeline": [
+      {
+        "era": "Ancient historic era",
+        "name": "Nasik / Nashik",
+        "note": "Attested in early historic cave inscriptions (such as the Nasik/Pandavleni records of the Satavahana and Abhira periods)."
+      },
+      {
+        "era": "Mughal era (from 1487 CE onward)",
+        "name": "Gulshanabad",
+        "note": "District history records that under Mughal rule the province and town were known as Gulshanabad."
+      },
+      {
+        "era": "Maratha & British eras (to 1818 onward)",
+        "name": "Nasik / Nashik",
+        "note": "District history records restoration of the older name under the Peshwas prior to British takeover in 1818; modern English standard prefers Nashik over Nasik."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nashik District · History",
+        "url": "https://nashik.gov.in/en/about-district/history/"
+      }
+    ]
+  },
+  {
+    "id": "vasai",
+    "name": "Vasai",
+    "state": "Maharashtra",
+    "region": "west",
+    "lat": 19.3919,
+    "lng": 72.8397,
+    "kind": "language",
+    "summary": "Known locally as Vasai and under Gujarat Sultanate rule as Basai, the coastal stronghold was rendered Baçaim by the Portuguese and Bassein by the British.",
+    "why": "European powers adapted the Konkani/Gujarati coastal name Basai/Vasai into Portuguese and English orthographies during centuries of maritime rivalry, with modern Maharashtra using the Marathi form Vasai.",
+    "phonetics": "Vasai is the local Marathi name; Portuguese Baçaim and English Bassein are European forms associated with the same coastal center. The spellings show different transcriptions, but a precise sound-by-sound route among them is uncertain.",
+    "timeline": [
+      {
+        "era": "Sultanate & local usage",
+        "name": "Basai / Vasai",
+        "note": "Coastal port settlement under Gujarat Sultanate and regional Konkan usage prior to Portuguese cession."
+      },
+      {
+        "era": "1534–1739 (Portuguese rule)",
+        "name": "Baçaim",
+        "note": "Portuguese northern headquarters following the 1534 cession until captured by Maratha forces under Chimaji Appa in 1739."
+      },
+      {
+        "era": "1802–British period",
+        "name": "Bassein",
+        "note": "English rendering used in the 1802 Treaty of Bassein and subsequent British administration after 1817."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Vasai",
+        "note": "Current official Marathi and English name (part of Vasai-Virar in Palghar district)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Palghar District · Vasai Fort",
+        "url": "https://palghar.gov.in/en/tourist-place/vasai-fort/"
+      },
+      {
+        "label": "Britannica · Vasai-Virar",
+        "url": "https://www.britannica.com/place/Vasai-Virar"
+      }
+    ]
+  },
+  {
+    "id": "kolhapur",
+    "name": "Kolhapur",
+    "state": "Maharashtra",
+    "region": "west",
+    "lat": 16.705,
+    "lng": 74.2433,
+    "kind": "historical",
+    "summary": "Kolhapur and Karveer (Karvir) coexist as intertwined names for the historic Maratha city and its surrounding seat of governance.",
+    "why": "Following the 1731 Treaty of Warna, the Bhosale state was styled the Karveer (Kolhapur) State; today Kolhapur names the city and district while Karveer survives concurrently as the official taluka name.",
+    "phonetics": "Kolhapur and Karveer or Karvir coexist in regional usage; one is not simply a changed pronunciation of the other. The familiar Kolasura origin belongs to religious tradition rather than established historical linguistics.",
+    "timeline": [
+      {
+        "era": "Sacred & textual tradition",
+        "name": "Karveer / Karvir",
+        "note": "Traditional name associated with the Mahalakshmi shrine region; the Kolasura origin tale for Kolhapur belongs to Puranic lore.",
+        "tag": "tradition"
+      },
+      {
+        "era": "1731 onward",
+        "name": "Karveer State / Kolhapur",
+        "note": "Independent Bhosale principality established after the Treaty of Warna was known in Maratha and princely records as Karveer and Kolhapur.",
+        "tag": "parallel"
+      },
+      {
+        "era": "Modern administration",
+        "name": "Kolhapur (city & district) / Karveer (taluka)",
+        "note": "Kolhapur is the official city and district name, while Karveer remains the official name of the surrounding taluka.",
+        "tag": "parallel"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kolhapur District · History",
+        "url": "https://kolhapur.gov.in/en/history/"
+      }
+    ]
+  },
+  {
+    "id": "amravati",
+    "name": "Amravati",
+    "state": "Maharashtra",
+    "region": "west",
+    "lat": 20.932,
+    "lng": 77.7523,
+    "kind": "language",
+    "summary": "District history traces Amravati through earlier forms Udumbravati and Umbravati, while British Berar records used the spelling Amraoti.",
+    "why": "The modern name reflects Marathi standardization from older Prakrit/Sanskrit forms (Udumbravati/Umbravati) and local association with the Ambadevi temple, replacing the colonial spelling Amraoti.",
+    "phonetics": "Umbravati, Amraoti, and Amravati appear in local and colonial records. The English spelling Amraoti differs from the modern Marathi-based form, but the cited district history does not establish each intermediate sound change.",
+    "timeline": [
+      {
+        "era": "Early historic / Sanskritic tradition",
+        "name": "Udumbravati / Umbravati",
+        "note": "District history cites Udumbravati and its Prakrit form Umbravati as ancient predecessors, alongside tradition linking Amravati to the Ambadevi temple."
+      },
+      {
+        "era": "18th-century Maratha era",
+        "name": "Bhosle ki Amravati",
+        "note": "Informal historical designation after Chhatrapati Shahu granted Amravati and Badnera to Ranoji Bhosle in 1722.",
+        "tag": "parallel"
+      },
+      {
+        "era": "British Berar administration",
+        "name": "Amraoti",
+        "note": "Colonial English spelling used in Berar and Central Provinces & Berar records."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Amravati",
+        "note": "Current official Marathi and English spelling."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Amravati District · History",
+        "url": "https://amravati.gov.in/en/about-district/history/"
+      }
+    ]
+  },
+  {
+    "id": "kalyan",
+    "name": "Kalyan",
+    "state": "Maharashtra",
+    "region": "west",
+    "lat": 19.2403,
+    "lng": 73.1305,
+    "kind": "language",
+    "summary": "Mentioned in classical maritime texts as Kalliena and spelled Callian or Kallian in early British railway and colonial records, the Konkan port is now Kalyan.",
+    "why": "Colonial English used phonetic spellings like Callian and Kallian (including on the 1854 railway extension from Thane), before standard Marathi transliteration Kalyan prevailed.",
+    "phonetics": "Callian and Kallian are older European spellings of Kalyan. They represent different attempts to write the local name; Kalliena is a classical transcription whose exact relationship to the modern settlement is discussed in historical accounts.",
+    "timeline": [
+      {
+        "era": "Classical maritime era",
+        "name": "Kalliena / Kalyana",
+        "note": "Inland Konkan port on the Ulhas River referenced in early trade accounts such as the Periplus of the Erythraean Sea."
+      },
+      {
+        "era": "Early British & railway era (19th century)",
+        "name": "Callian / Kallian",
+        "note": "Colonial English spellings used in early maps and Great Indian Peninsula Railway records."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Kalyan",
+        "note": "Standard official English and Marathi name (part of Kalyan-Dombivli)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Zilla Parishad Thane · Kalyan",
+        "url": "https://zpthane.maharashtra.gov.in/en/kalyan/"
+      },
+      {
+        "label": "Britannica · Kalyan",
+        "url": "https://www.britannica.com/place/Kalyan-India"
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad",
+    "name": "Ahmedabad",
+    "state": "Gujarat",
+    "region": "west",
+    "lat": 23.0225,
+    "lng": 72.5714,
+    "kind": "historical",
+    "summary": "Ahmad Shah founded Ahmedabad in 1411. Ashaval and Karnavati are linked to earlier settlements in the area, while Amdavad is the living Gujarati form of Ahmedabad.",
+    "why": "Rather than a simple legal renaming, Ahmedabad reflects three layered urban foundations along the Sabarmati—Bhil-era Ashaval, Chaulukya Karnavati, and the 1411 Sultanate capital—though Karnavati has also surfaced in modern political renaming debates.",
+    "phonetics": "Ahmedabad preserves the name of Ahmad Shah in formal English, while Gujarati speakers commonly say Amdavad. Ashaval and Karnavati are associated with earlier settlements in the area rather than proven former names of the city founded in 1411.",
+    "timeline": [
+      {
+        "era": "10th–11th century",
+        "name": "Ashaval / Ashapalli",
+        "note": "Earlier settlement along the Sabarmati associated in regional histories with a Bhil chieftain."
+      },
+      {
+        "era": "Late 11th century",
+        "name": "Karnavati",
+        "note": "City established by Chaulukya king Karna I after defeating Ashaval; also invoked in modern renaming proposals.",
+        "tag": "debated"
+      },
+      {
+        "era": "1411 onward",
+        "name": "Ahmedabad (local Gujarati: Amdavad)",
+        "note": "Founded by Sultan Ahmad Shah I of the Gujarat Sultanate in 1411; remains the official name."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Government of Gujarat (NRI Division) · Ahmedabad History",
+        "url": "https://nri.gujarat.gov.in/home/ahmedabadhistory"
+      },
+      {
+        "label": "Britannica · Ahmedabad",
+        "url": "https://www.britannica.com/place/Ahmedabad"
+      },
+      {
+        "label": "Indian Culture Portal · Historic Cities of India",
+        "url": "https://www.indianculture.gov.in/historic-cities-of-india"
+      }
+    ]
+  },
+  {
+    "id": "bharuch",
+    "name": "Bharuch",
+    "state": "Gujarat",
+    "region": "west",
+    "lat": 21.7051,
+    "lng": 72.9959,
+    "kind": "language",
+    "summary": "Ancient Bhrigukachchha and Greco-Roman Barygaza became Broach under British rule before returning to Gujarati Bharuch.",
+    "why": "Indian, Greco-Roman, and British sources used different forms for this long-lived port. Barygaza is an ancient outside transcription and Broach a later English exonym; modern Bharuch reflects Gujarati usage rather than a documented single restoration decree.",
+    "phonetics": "Bhrigukachchha, Bharukachchha, Barygaza, Broach, and Bharuch belong to Sanskritic, Prakrit, Greco-Roman, colonial English, and Gujarati records. They overlap as translations and transcriptions across languages; they should not all be treated as official successive renamings.",
+    "timeline": [
+      {
+        "era": "Ancient Indian texts",
+        "name": "Bhrigukachchha / Bharukachchha",
+        "note": "Ancient port at the Narmada mouth, associated in Puranic tradition with sage Bhrigu."
+      },
+      {
+        "era": "1st century CE",
+        "name": "Barygaza",
+        "note": "Greco-Roman transcription for the Indian Ocean port, used alongside Indian names rather than replacing them administratively.",
+        "tag": "external name"
+      },
+      {
+        "era": "British colonial era",
+        "name": "Broach",
+        "note": "Anglicised spelling used in East India Company and Bombay Presidency records."
+      },
+      {
+        "era": "Post-independence",
+        "name": "Bharuch",
+        "note": "Official Gujarati-based spelling restored in modern administration."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bharuch District · History",
+        "url": "https://bharuch.nic.in/history/"
+      },
+      {
+        "label": "Government of Gujarat (NRI Division) · Bharuch History",
+        "url": "https://nri.gujarat.gov.in/nrigujarat/Home/bharuchhistory"
+      }
+    ]
+  },
+  {
+    "id": "khambhat",
+    "name": "Khambhat",
+    "state": "Gujarat",
+    "region": "west",
+    "lat": 22.3181,
+    "lng": 72.619,
+    "kind": "language",
+    "summary": "Known in medieval Indian Ocean trade and colonial records as Cambay, the port's historical Indian name is Khambhat, rooted in earlier Stambhatirtha.",
+    "why": "European traders adapted Khambhat as Cambay (giving the Gulf of Cambay its colonial name); modern Indian cartography and administration use Khambhat.",
+    "phonetics": "Cambay is the European trade name for the port known locally as Khambhat. Stambhatirtha is an older Sanskritic association; the exact route from that form to Khambhat is not fully documented.",
+    "timeline": [
+      {
+        "era": "Early medieval Sanskrit usage",
+        "name": "Stambhatirtha / Stambhapura",
+        "note": "Sanskritic name of the port town at the head of the gulf."
+      },
+      {
+        "era": "Medieval & colonial trade",
+        "name": "Cambay",
+        "note": "European and British spelling used for the port and the Princely State of Cambay."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Khambhat",
+        "note": "Standard Gujarati and official Indian spelling for the town and gulf."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Britannica · Khambhat",
+        "url": "https://www.britannica.com/place/Khambhat"
+      },
+      {
+        "label": "Anand District · History",
+        "url": "https://anand.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "valsad",
+    "name": "Valsad",
+    "state": "Gujarat",
+    "region": "west",
+    "lat": 20.5992,
+    "lng": 72.9342,
+    "kind": "language",
+    "summary": "Spelled Bulsar in British colonial records, the South Gujarat coastal town and district use the Gujarati name Valsad.",
+    "why": "Official district history records that Bulsar was the historical/colonial spelling of Valsad, which is derived from the Gujarati compound vad-saal ('covered by banyan trees') and became a separate district in 1964.",
+    "phonetics": "Bulsar is the older English spelling of Gujarati Valsad. The first consonant and final letters differ in Roman writing, but the source does not establish a single official moment when local speech changed.",
+    "timeline": [
+      {
+        "era": "British colonial era",
+        "name": "Bulsar",
+        "note": "Anglicised spelling used in colonial administration and railways."
+      },
+      {
+        "era": "1964 onward",
+        "name": "Valsad",
+        "note": "Carved out from Surat as Valsad district on 1 June 1964; standard Gujarati and English form."
+      }
+    ],
+    "sources": [
+      {
+        "label": "District Court Valsad · History",
+        "url": "https://valsad.dcourts.gov.in/about-department/history/"
+      },
+      {
+        "label": "Valsad District · History",
+        "url": "https://valsad.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "junagadh",
+    "name": "Junagadh",
+    "state": "Gujarat",
+    "region": "west",
+    "lat": 21.5222,
+    "lng": 70.4579,
+    "kind": "historical",
+    "summary": "Ancient Girinagar near Mount Girnar evolved through medieval Jirnadurg ('old fort') into Junagadh, which British records standardized after 1820 alongside the regional name Sorath.",
+    "why": "Junagadh's name layers reflect successive capitals and fortifications—classical Girinagar, Chudasama/medieval Jirnadurg, and Gujarati Junagadh—while Sorath named the broader Saurashtra territory and early post-1947 district.",
+    "phonetics": "Junagadh means old fort in Gujarati, while Junagarh is a colonial Roman variant. Girinagar and Jirnadurg are older regional or fort names; their connections to the present city are historical layers rather than a proven linear phonetic chain.",
+    "timeline": [
+      {
+        "era": "Ancient & classical era",
+        "name": "Girinagar",
+        "note": "Classical city near Mount Girnar and the Ashokan Rock Edicts; district history also lists traditional names like Puratanpur."
+      },
+      {
+        "era": "Medieval era",
+        "name": "Jirnadurg / Jirnagadh",
+        "note": "Sanskritized form meaning 'old fort', underlying Gujarati Junagadh."
+      },
+      {
+        "era": "Post-1820 & Princely State",
+        "name": "Junagadh / Junagarh",
+        "note": "District history notes British registration and public standardization of Junagadh after 1820; early post-1947 administration briefly used Sorath district.",
+        "tag": "parallel"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Junagadh District · History",
+        "url": "https://junagadh.nic.in/history/"
+      },
+      {
+        "label": "Survey of India · Junagarh Heritage Note (PDF)",
+        "url": "https://surveyofindia.gov.in/files/Junagarh.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jamnagar",
+    "name": "Jamnagar",
+    "state": "Gujarat",
+    "region": "west",
+    "lat": 22.4707,
+    "lng": 70.0577,
+    "kind": "historical",
+    "summary": "Founded in 1540 by Jam Rawal as Nawanagar ('new town'), the capital of the Jadeja rulers gradually came to be called Jamnagar ('town of the Jams').",
+    "why": "While Nawanagar remained the formal title of the princely state until integration in 1948–49, popular and modern usage adopted Jamnagar after the dynastic title 'Jam' of its rulers.",
+    "phonetics": "Nawanagar means new town and Jamnagar town of the Jam rulers. Both names appeared in princely-state and city contexts, so the change in emphasis should not be confused with a sound shift.",
+    "timeline": [
+      {
+        "era": "1540 CE",
+        "name": "Nawanagar",
+        "note": "Founded by Jam Rawal of the Jadeja clan on the banks of the Rangmati and Nagmati rivers as his new capital."
+      },
+      {
+        "era": "Princely State & modern era",
+        "name": "Jamnagar",
+        "note": "Popularly named 'town of the Jams'; became the official city and district name when Jamnagar district was formed in 1949.",
+        "tag": "parallel"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jamnagar District · About District",
+        "url": "https://jamnagar.nic.in/about-district/"
+      }
+    ]
+  },
+  {
+    "id": "patan",
+    "name": "Patan",
+    "state": "Gujarat",
+    "region": "west",
+    "lat": 23.8493,
+    "lng": 72.1266,
+    "kind": "historical",
+    "summary": "Founded around 745–746 CE as Anhilpur Patan (Anhilwad Patan) and recorded in medieval Persian chronicles as Nahrwala, the former Gujarat capital is now simply Patan.",
+    "why": "The longer Anhilpur or Anhilwad Patan appears in accounts of Gujarat’s medieval capital. Nahrwala is a name used by Arabic and Persian geographers; the shorter Patan remained in local use and is the modern standard.",
+    "phonetics": "Patan is a shorter form within a history that includes Anhilpur or Anhilwad Patan. Nahrwala is a medieval Arabic and Persian rendering in outside accounts, not a documented municipal renaming.",
+    "timeline": [
+      {
+        "era": "745–746 CE",
+        "name": "Anhilpur Patan / Anhilwad Patan",
+        "note": "Fortified capital founded by Vanraj Chavda (Sanskrit: Anahilapataka), named after his companion Anhil."
+      },
+      {
+        "era": "Medieval Persian chronicles",
+        "name": "Nahrwala",
+        "note": "Arabic and Persian geographical rendering, not a verified citywide official renaming.",
+        "tag": "external name"
+      },
+      {
+        "era": "Early modern to present",
+        "name": "Patan",
+        "note": "Shortened form retained by the modern town and district."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Patan District · Culture & Heritage",
+        "url": "https://patan.nic.in/culture-heritage/"
+      }
+    ]
+  },
+  {
+    "id": "surat",
+    "name": "Surat",
+    "state": "Gujarat",
+    "region": "west",
+    "lat": 21.1702,
+    "lng": 72.8311,
+    "kind": "historical",
+    "summary": "Tradition links the early 16th-century settlement on the Tapi to the name Suryapur, before Sultanate administration established the seaport name Surat.",
+    "why": "Jain records and regional accounts recall Malik Gopi's proposed/early name Suryapur ('city of the sun') alongside the port area reference Choryasi, while Gujarat Sultanate rule standardized Surat by the 1520s.",
+    "phonetics": "Surat appears in several European spellings such as Suratte and Soorat. Suryapur is a traditional earlier name, but its exact historical relationship to the attested port name remains debated.",
+    "timeline": [
+      {
+        "era": "Late 15th–early 16th century",
+        "name": "Suryapur / Choryasi",
+        "note": "Suryapur appears in Jain idol inscriptions and tradition tied to Malik Gopi; state history also notes the early port reference Choryasi.",
+        "tag": "tradition"
+      },
+      {
+        "era": "c. 1520 onward",
+        "name": "Surat",
+        "note": "Established as the prominent Sultanate, Mughal, and European-trading seaport on the Tapi River."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Government of Gujarat (NRI Division) · Surat History",
+        "url": "https://nri.gujarat.gov.in/Home/surathistory"
+      },
+      {
+        "label": "Surat Municipal Corporation · History",
+        "url": "https://www.suratmunicipal.gov.in/thecity/history"
+      }
+    ]
+  },
+  {
+    "id": "navsari",
+    "name": "Navsari",
+    "state": "Gujarat",
+    "region": "west",
+    "lat": 20.9467,
+    "lng": 72.952,
+    "kind": "historical",
+    "summary": "Recorded in 7th-century Chalukya grants as Navsarika, the South Gujarat town also carries medieval traditions of Nagmandal and Paarsipuri before stabilizing as Navsari.",
+    "why": "Navsari preserves a documented 7th-century administrative name (Navsarika) alongside later folk and Parsi settlement etymologies (Paarsipuri, navo-sari) recorded in the district history.",
+    "phonetics": "Navsarika appears in early records and Navsari is the modern Gujarati form. Paarsipuri and Nagmandal belong to local traditions; the popular Parsi explanation of the modern name is not established by the earlier inscription.",
+    "timeline": [
+      {
+        "era": "7th century (671 CE)",
+        "name": "Navsarika (Samana Navsarika)",
+        "note": "Recorded in Chalukya inscriptions of the Lata branch."
+      },
+      {
+        "era": "Medieval traditions",
+        "name": "Nagmandal / Paarsipuri",
+        "note": "District history records alternative traditional names tied to local Naga lore and early Parsi settlement.",
+        "tag": "tradition"
+      },
+      {
+        "era": "Modern usage",
+        "name": "Navsari",
+        "note": "Current official city and district name (carved out of Valsad district in 1997)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Navsari District · History",
+        "url": "https://navsari.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "margao",
+    "name": "Margao",
+    "state": "Goa",
+    "region": "west",
+    "lat": 15.2832,
+    "lng": 73.9862,
+    "kind": "language",
+    "summary": "South Goa's commercial hub is called Margao in English, Madgaon in Konkani and Marathi, and Margão in Portuguese, with roots traced to Sanskrit Mathagrama.",
+    "why": "Portuguese orthography turned the regional name Madgaon into Margão, and post-1961 English dropped the tilde to yield Margao while Konkani and railway usage retain Madgaon in parallel.",
+    "phonetics": "Margão is the Portuguese spelling, Margao the usual English rendering, and Madgaon a Konkani and Marathi form still used locally. The tilde in Portuguese marks a nasal vowel; these are overlapping language forms rather than a single dated sequence.",
+    "timeline": [
+      {
+        "era": "Pre-colonial usage",
+        "name": "Mathagrama",
+        "note": "Sanskritized name ('village of monasteries/mathas') preserved in local cultural and community heritage."
+      },
+      {
+        "era": "Portuguese colonial era",
+        "name": "Margão",
+        "note": "Portuguese administrative spelling in Salcete."
+      },
+      {
+        "era": "Modern parallel usage",
+        "name": "Margao / Madgaon",
+        "note": "Margao is used in English municipal administration, while Madgaon is used in Konkani, Marathi, and Indian Railways.",
+        "tag": "parallel"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Britannica · Madgaon (Margao)",
+        "url": "https://www.britannica.com/place/Madgaon"
+      },
+      {
+        "label": "Margao Municipal Council · Places to Visit",
+        "url": "https://mmcmargao.goa.gov.in/city-info/places-to-visit/"
+      },
+      {
+        "label": "South Goa District · History",
+        "url": "https://southgoa.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "velha-goa",
+    "name": "Velha Goa (Old Goa)",
+    "state": "Goa",
+    "region": "west",
+    "lat": 15.5009,
+    "lng": 73.9116,
+    "kind": "historical",
+    "summary": "Built on the Mandovi port settlement of Ela after 1510 as Cidade de Goa, the abandoned colonial capital became Velha Goa ('Old Goa')—distinct from nearby Kadamba-era Goa Velha (Govapuri).",
+    "why": "When epidemics forced the Portuguese to move their capital to Panjim (Nova Goa) in the 18th–19th centuries, the former metropolis at Ela was retroactively termed Velha Goa, often confused with the older southern site Goa Velha.",
+    "phonetics": "Velha Goa is Portuguese for Old Goa; the English form translates it rather than changing its pronunciation. Nearby Goa Velha is a different place, even though the Portuguese words appear in reverse order.",
+    "timeline": [
+      {
+        "era": "Pre-1510",
+        "name": "Ela",
+        "note": "Mandovi riverfront settlement under Bijapur rule; distinct from the earlier Kadamba port Govapuri (Goa Velha) on the Zuari."
+      },
+      {
+        "era": "1510–18th century",
+        "name": "Cidade de Goa",
+        "note": "Capital of Portuguese Estado da Índia following Afonso de Albuquerque's 1510 conquest."
+      },
+      {
+        "era": "19th century onward",
+        "name": "Velha Goa / Old Goa",
+        "note": "Retroactive designation after the colonial seat moved downstream to Panjim/Nova Goa."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Archaeological Survey of India · Churches and Convents of Goa",
+        "url": "https://asi.nic.in/pages/WorldHeritageChurchesandConventsofGoa"
+      },
+      {
+        "label": "Goa Tourism · Goapuri & Velha Goa (PDF)",
+        "url": "https://goatourism.gov.in/wp-content/uploads/2019/09/Goapuri-Goa-Velha.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mapusa",
+    "name": "Mapusa",
+    "state": "Goa",
+    "region": "west",
+    "lat": 15.5915,
+    "lng": 73.809,
+    "kind": "language",
+    "summary": "The North Goa market town of Mhapsa was written Mapuçá in Portuguese administration and standardized as Mapusa in modern English.",
+    "why": "Portuguese orthography used the cedilla ('ç') and final stress accent ('á') to approximate the local Konkani marketplace name Mhapsa, which modern Goa administration spells Mapusa without diacritics.",
+    "phonetics": "Mhapsa is a Konkani form, Mapuçá a Portuguese spelling, and Mapusa the current English form. Their Roman letters differ in how they represent local sounds; the popular market-measure etymology remains uncertain.",
+    "timeline": [
+      {
+        "era": "Pre-colonial & Konkani usage",
+        "name": "Mhapsa",
+        "note": "Local Konkani name for the Bardez agrarian market center under the Gaunkari system.",
+        "tag": "parallel"
+      },
+      {
+        "era": "Portuguese colonial era",
+        "name": "Mapuçá",
+        "note": "Portuguese administrative spelling; granted town status in 1858."
+      },
+      {
+        "era": "Post-1961",
+        "name": "Mapusa",
+        "note": "Standard English spelling in North Goa administration."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Heritage of Portuguese Influence (HPIP) · Mapuçá",
+        "url": "https://hpip.org/en/Contents/Place/573"
+      },
+      {
+        "label": "North Goa District · History",
+        "url": "https://northgoa.gov.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "hanumangarh",
+    "name": "Hanumangarh",
+    "state": "Rajasthan",
+    "region": "north",
+    "lat": 29.5815,
+    "lng": 74.3294,
+    "kind": "official",
+    "summary": "Originally known as Bhatner after its Bhati Rajput builders, the northern Rajasthan fort-town was renamed Hanumangarh in 1805 following its capture by Bikaner.",
+    "why": "Maharaja Surat Singh of Bikaner captured the Bhatner fort from the Bhatis on a Tuesday—the day sacred to Lord Hanuman—and officially renamed both fort and settlement Hanumangarh.",
+    "phonetics": "Bhatner and Hanumangarh are distinct names separated by a deliberate eighteenth or nineteenth-century political change. The -garh ending in the newer name means fort, not a changed pronunciation of Bhatner.",
+    "timeline": [
+      {
+        "era": "Medieval era (date debated: 295 CE vs 1295 CE)",
+        "name": "Bhatner",
+        "note": "Fortress and trade town along the Ghaggar on the Delhi–Multan route, built by Bhati ruler Bhupat."
+      },
+      {
+        "era": "1805 CE",
+        "name": "Hanumangarh",
+        "note": "Renamed by Maharaja Surat Singh of Bikaner after conquering Bhatner on a Tuesday (Hanuman's day); became a separate district in 1994."
+      }
+    ],
+    "sources": [
+      {
+        "label": "District Court Hanumangarh · History",
+        "url": "https://hanumangarh.dcourts.gov.in/about-department/history/"
+      },
+      {
+        "label": "Rajasthan Tourism (OBMS) · Hanumangarh",
+        "url": "https://obms-tourist.rajasthan.gov.in/citydetail/Hanumangarh"
+      }
+    ]
+  },
+  {
+    "id": "sri-ganganagar",
+    "name": "Sri Ganganagar",
+    "state": "Rajasthan",
+    "region": "north",
+    "lat": 29.9038,
+    "lng": 73.8772,
+    "kind": "official",
+    "summary": "The small Bikaner settlement of Ramnagar was redeveloped and renamed Sri Ganganagar following the opening of the Gang Canal in 1927.",
+    "why": "To honor Maharaja Ganga Singh of Bikaner, whose Sutlej-fed Gang Canal transformed the arid tract into irrigated farmland, the newly planned town replacing Ramnagar was named Sri Ganganagar.",
+    "phonetics": "Ramnagar and Sri Ganganagar are separate commemorative names. Sri or Shri is an honorific spelling variation, and Ganganagar refers to Maharaja Ganga Singh rather than an altered sound of Ramnagar.",
+    "timeline": [
+      {
+        "era": "Pre-1927",
+        "name": "Ramnagar",
+        "note": "Small settlement in the northern arid tract of Bikaner State prior to canal irrigation."
+      },
+      {
+        "era": "1927 onward",
+        "name": "Sri Ganganagar",
+        "note": "Planned agricultural city named after Maharaja Ganga Singh following the Gang Canal opening on 26 October 1927."
+      }
+    ],
+    "sources": [
+      {
+        "label": "District Court Sri Ganganagar · History",
+        "url": "https://ganganagar.dcourts.gov.in/about-department/history/"
+      },
+      {
+        "label": "Britannica · Sri Ganganagar",
+        "url": "https://www.britannica.com/place/Sri-Ganganagar"
+      }
+    ]
+  },
+  {
+    "id": "ajmer",
+    "name": "Ajmer",
+    "state": "Rajasthan",
+    "region": "north",
+    "lat": 26.4499,
+    "lng": 74.6399,
+    "kind": "historical",
+    "summary": "Founded by Chauhan rulers as Ajayameru ('invincible hill'), the city contracted over centuries into Ajmer and was sometimes spelled Ajmere in British records.",
+    "why": "Ajayameru combined the founder's name (Ajayaraja/Ajayadeva) with 'meru' (referring to Taragarh Hill), shortening through Prakrit/vernacular speech to Ajmer; British administration later styled the enclave Ajmer-Merwara.",
+    "phonetics": "Ajayameru is the older Sanskritic form associated with the Chauhan foundation; Ajmer is the shorter vernacular name. Ajmere is an older English spelling, while the exact intermediate pronunciations are not documented.",
+    "timeline": [
+      {
+        "era": "11th–12th century",
+        "name": "Ajayameru",
+        "note": "Chahamana (Chauhan) capital attributed to Ajayaraja II (or earlier Ajayadeva/Ajayaraja I in some traditions)."
+      },
+      {
+        "era": "Medieval to British era",
+        "name": "Ajmer / Ajmere (Ajmer-Merwara)",
+        "note": "Contracted form used in Sultanate, Mughal, and Maratha periods; British India used Ajmere alongside Ajmer for the Ajmer-Merwara province."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Britannica · Ajmer",
+        "url": "https://www.britannica.com/place/Ajmer"
+      },
+      {
+        "label": "Incredible India · Ajmer",
+        "url": "https://www.incredibleindia.gov.in/en/rajasthan/ajmer"
+      },
+      {
+        "label": "District Court Ajmer · History",
+        "url": "https://ajmer.dcourts.gov.in/about-department/history/"
+      }
+    ]
+  },
+  {
+    "id": "chittorgarh",
+    "name": "Chittorgarh",
+    "state": "Rajasthan",
+    "region": "north",
+    "lat": 24.8887,
+    "lng": 74.6269,
+    "kind": "historical",
+    "summary": "Chitor and Chittorgarh are linked to older Chitrakuta; after the 1303 siege, Khizrabad was briefly applied to the captured fort. The fort designation should not be treated as a stable citywide rename.",
+    "why": "Alauddin Khalji's 1303 renaming honored his son Khizr Khan after the siege of Mewar's capital, but Rajput recovery under Rana Hammir restored the older Chitor/Chittor identity.",
+    "phonetics": "Chitor, Chittaurgarh, and Chittorgarh are Roman forms associated with the same fort-city name; -garh means fort. Khizrabad was a short-lived Sultanate designation for the captured fort, not a phonetic step.",
+    "timeline": [
+      {
+        "era": "Early medieval era",
+        "name": "Chitrakuta",
+        "note": "Early Sanskrit name of the hill fortress, traditionally linked to Chitrangada Mori."
+      },
+      {
+        "era": "1303 CE (brief Sultanate period)",
+        "name": "Khizrabad",
+        "note": "Name applied to the captured fort after the 1303 siege; its use as a citywide official name is less clear.",
+        "tag": "fort designation"
+      },
+      {
+        "era": "Later medieval to present",
+        "name": "Chitor / Chittaurgarh / Chittorgarh",
+        "note": "Restored Mewar name; modern administration uses Chittorgarh alongside variant spelling Chittaurgarh."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Britannica · Chittorgarh",
+        "url": "https://www.britannica.com/place/Chittorgarh"
+      },
+      {
+        "label": "District Court Chittorgarh · History",
+        "url": "https://chittorgarh.dcourts.gov.in/about-department/history/"
+      }
+    ]
+  },
+  {
+    "id": "kota",
+    "name": "Kota",
+    "state": "Rajasthan",
+    "region": "north",
+    "lat": 25.2138,
+    "lng": 75.8648,
+    "kind": "language",
+    "summary": "The Hada Rajput state and city on the Chambal River were officially spelled Kotah during the British era before stabilizing as Kota.",
+    "why": "Colonial orthography added a trailing '-h' to mark the long final vowel of Kotah; modern Rajasthan uses Kota, while local tradition traces the root to Bhil chieftain Kotya.",
+    "phonetics": "Kotah is the older English spelling and Kota the current Roman form. The final h was an English writing convention; stories linking the name to Kotya Bhil or to a fort remain historical traditions.",
+    "timeline": [
+      {
+        "era": "1631–British era",
+        "name": "Kotah",
+        "note": "Independent Hada principality separated from Bundi in 1631 under Shah Jahan; British treaties and gazetteers spelled it Kotah."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Kota",
+        "note": "Standard modern English and Hindi spelling."
+      }
+    ],
+    "sources": [
+      {
+        "label": "District Court Kota · History",
+        "url": "https://kota.dcourts.gov.in/about-department/history/"
+      },
+      {
+        "label": "Britannica · Kota",
+        "url": "https://www.britannica.com/place/Kota-India"
+      }
+    ]
+  },
+  {
+    "id": "alwar",
+    "name": "Alwar",
+    "state": "Rajasthan",
+    "region": "north",
+    "lat": 27.553,
+    "lng": 76.6346,
+    "kind": "official",
+    "summary": "Spelled Ulwar in 19th-century British gazetteers and treaties, the princely capital's official English spelling was changed to Alwar under Maharaja Jai Singh in the early 20th century.",
+    "why": "Under Maharaja Sawai Jai Singh Prabhakar (r. 1892–1937), the state adopted the spelling Alwar—both aligning with local pronunciation and historical research linking it to 11th-century Alpur, and moving the state up alphabetically from the end of British lists.",
+    "phonetics": "Ulwar and Alwar are historical English spellings of the same princely capital. The local name’s first vowel is often represented differently in Roman letters; proposed much older origins such as Alpur remain debated.",
+    "timeline": [
+      {
+        "era": "1775–early 20th century",
+        "name": "Ulwar",
+        "note": "British colonial spelling used in early treaties (1803) and the Gazetteer of Ulwur."
+      },
+      {
+        "era": "Early 20th century onward",
+        "name": "Alwar",
+        "note": "Official English spelling adopted under Maharaja Jai Singh; retained after integration into Rajasthan."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rajasthan District Gazetteers · Alwar (Archive PDF)",
+        "url": "https://ia801408.us.archive.org/9/items/in.ernet.dli.2015.120403/2015.120403.Rajasthan-Distict-Gazetteers-Alwar_text.pdf"
+      },
+      {
+        "label": "District Court Alwar · History",
+        "url": "https://alwar.dcourts.gov.in/about-department/history/"
+      }
+    ]
+  },
+  {
+    "id": "nagaur",
+    "name": "Nagaur",
+    "state": "Rajasthan",
+    "region": "north",
+    "lat": 27.202,
+    "lng": 73.7339,
+    "kind": "historical",
+    "summary": "Associated in epic and fort tradition with Ahichhatrapur and medieval Nagapura, the central Rajasthan oasis town evolved into Nagaur.",
+    "why": "District and fort histories associate Nagaur with Nagapura and with traditional Ahichhatrapur or Ahichhatrapur-like forms. The epic association is not a verified earlier municipal name; Nagaur is the established modern form.",
+    "phonetics": "Nagapura and Nagaur are associated with the same Rajasthan town in historical accounts. Ahichhatrapur is a traditional identification and should not be read as a securely documented former official name.",
+    "timeline": [
+      {
+        "era": "Epic & regional tradition",
+        "name": "Ahichhatrapur",
+        "note": "Traditional historical association, not an established earlier official city name.",
+        "tag": "tradition"
+      },
+      {
+        "era": "Medieval period",
+        "name": "Nagapura / Nagaur",
+        "note": "Associated with Naga/Chauhan rule, Delhi Sultanate governance, and Marwar Rathore authority."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Nagaur",
+        "note": "Current official city and district name."
+      }
+    ],
+    "sources": [
+      {
+        "label": "District Court Nagaur · History",
+        "url": "https://nagaur.dcourts.gov.in/about-department/history/"
+      },
+      {
+        "label": "Britannica · Nagaur",
+        "url": "https://www.britannica.com/place/Nagaur"
+      }
+    ]
+  },
+  {
+    "id": "jaisalmer",
+    "name": "Jaisalmer",
+    "state": "Rajasthan",
+    "region": "north",
+    "lat": 26.9157,
+    "lng": 70.9083,
+    "kind": "language",
+    "summary": "Founded in 1156 CE by Rawal Jaisal on Trikuta Hill after relocating from Lodhurva, the desert capital was spelled Jeysulmere in 19th-century British gazetteers before standardizing as Jaisalmer.",
+    "why": "Colonial English adapted the Bhatti capital's name with 'Jey-' and '-mere' conventions, while modern Indian usage uses Jaisalmer (combining founder Rawal Jaisal and 'meru' hill).",
+    "phonetics": "Jeysulmere is a colonial English spelling of Jaisalmer. Lodhurva was an earlier nearby capital, not an earlier name for the city founded on Trikuta Hill.",
+    "timeline": [
+      {
+        "era": "1156 CE",
+        "name": "Jaisalmer",
+        "note": "Founded on Trikuta Hill by Rawal Jaisal."
+      },
+      {
+        "era": "19th–early 20th century",
+        "name": "Jeysulmere",
+        "note": "Colonial English spelling in the Imperial Gazetteer of India and Rajputana records."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Jaisalmer",
+        "note": "Current official English and Hindi spelling."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Indian Culture Portal · The Golden Fort of Jaisalmer",
+        "url": "https://www.indianculture.gov.in/forts-of-india/discover-forts-of-india/title=The_Golden_Fort_of_Jaisalmer/nid=2806376"
+      },
+      {
+        "label": "Britannica · Jaisalmer",
+        "url": "https://www.britannica.com/place/Jaisalmer"
+      },
+      {
+        "label": "District Court Jaisalmer · History",
+        "url": "https://jaisalmer.dcourts.gov.in/about-department/history/"
+      }
+    ]
+  },
+  {
+    "id": "beawar",
+    "name": "Beawar",
+    "state": "Rajasthan",
+    "region": "north",
+    "lat": 26.1011,
+    "lng": 74.319,
+    "kind": "historical",
+    "summary": "Beawar grew from a British cantonment beside the planned town Nayanagar; the connected urban area came to use Beawar. These were related sites rather than a simple city renaming.",
+    "why": "Although Dixon named the new grid-planned bazaar Nayanagar ('new town') or Naya Shahar, the adjacent village/cantonment name Beawar (Beawar Khas) prevailed in administrative and popular use, with Nayanagar remaining an alternative historical designation.",
+    "phonetics": "Beawar and Nayanagar referred to connected cantonment and planned-town areas that grew together. Their coexistence is urban history rather than a simple sequence of one word changing pronunciation.",
+    "timeline": [
+      {
+        "era": "Pre-1836",
+        "name": "Beawar Khas / Cantonment",
+        "note": "Small village and adjacent British cantonment established in the Merwara tract."
+      },
+      {
+        "era": "1836",
+        "name": "Nayanagar (Naya Shahar)",
+        "note": "Planned trading town founded by Col. Charles George Dixon beside the cantonment.",
+        "tag": "parallel"
+      },
+      {
+        "era": "Later 19th century onward",
+        "name": "Beawar",
+        "note": "The cantonment name superseded Nayanagar for the city (municipality formed 1867; district headquarters in modern Rajasthan)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Britannica · Beawar",
+        "url": "https://www.britannica.com/place/Beawar"
+      },
+      {
+        "label": "District Court Beawar · History",
+        "url": "https://beawar.dcourts.gov.in/about-department/history/"
+      }
+    ]
+  }
+]

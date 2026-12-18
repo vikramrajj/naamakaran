@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6f4ee" />
+  <meta name="description" content="Explore the layered histories of Indian city names on an interactive map." />
+  <title>Naamakaran — The names of India's cities</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/leaflet.css" />
+  <link rel="stylesheet" href="assets/MarkerCluster.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Naamakaran home"><span class="brand-mark">न</span><span>naamakaran<span class="brand-dot">.</span></span></a>
+      <nav class="topnav" aria-label="Main navigation"><a href="#explore" class="active">Explore map</a><a href="#about">About the project</a></nav>
+      <div class="topbar-right"><span class="edition">AN ATLAS OF PLACE NAMES</span><button class="about-icon" id="aboutButton" aria-label="About this atlas">?</button></div>
+    </header>
+
+    <main id="explore">
+      <section class="intro">
+        <div class="intro-copy"><div class="eyebrow"><span class="line"></span> THE LIVING GEOGRAPHY OF INDIA</div><h1>Every place has<br/><em>more than one story.</em></h1><p>Trace the names cities have carried through language, memory, empire, and time. Pick a place on the map to begin.</p></div>
+        <div class="intro-aside"><div class="intro-symbol"></div><div><strong id="cityCount">—</strong><span>city stories to explore</span></div><div class="aside-rule"></div><div><strong>01</strong><span>country, countless names</span></div></div>
+      </section>
+
+      <section class="explorer" aria-label="Interactive atlas">
+        <div class="map-side">
+          <div class="map-toolbar"><div class="map-heading"><span class="mini-icon"></span><span>EXPLORE THE MAP</span></div><div class="map-toolbar-right"><span class="map-hint">Select a marker to uncover its story</span><button id="resetMap" class="text-button">Reset view</button></div></div>
+          <div class="map-frame"><div id="map" role="application" aria-label="Map of India with city name histories"></div><div class="map-legend"><span class="legend-dot"></span> Cities with a name story <span class="legend-separator"></span><span id="visibleCount">—</span> shown</div><div class="map-credit">Boundaries: DataMeet · geoBoundaries</div></div>
+        </div>
+        <aside class="story-side" id="storySide" aria-label="City details">
+          <div class="search-wrap"><label for="searchInput" class="sr-only">Search city or historic name</label><span class="search-icon" aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search a city or an old name..." autocomplete="off" /><kbd>/</kbd></div>
+          <div class="filters"><label for="regionFilter" class="sr-only">Filter by region</label><select id="regionFilter"><option value="all">All regions</option><option value="north">North</option><option value="west">West</option><option value="south">South</option><option value="east">East</option><option value="central">Central</option><option value="northeast">Northeast</option></select><label for="kindFilter" class="sr-only">Filter by kind of name change</label><select id="kindFilter"><option value="all">All stories</option><option value="official">Official changes</option><option value="language">Language & spelling</option><option value="historical">Older histories</option></select></div>
+          <button id="browseAll" class="browse-button">Browse all city stories <span>☷</span></button>
+          <div id="storyContent" class="story-content" aria-live="polite"></div>
+        </aside>
+      </section>
+      <section class="bottom-strip"><span>FEATURED JOURNEYS</span><div id="featured" class="featured-list"></div></section>
+    </main>
+    <footer id="about"><div><span class="footer-flower"></span><strong>Names are living history.</strong><p>This is a growing, curated atlas. Dates can describe different things: first recorded use, popular usage, or an official change. Traditions and disputed etymologies are marked as such.</p></div><div class="footer-links"><span>RESEARCH NOTES</span><a href="https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=113433" target="_blank" rel="noopener">Government name-change records ↗</a><a href="https://censusindia.gov.in/nada/index.php/catalog/912/download/36516/DH_2011_0700_PART_A_DCHB_NCT_OF_DELHI.pdf" target="_blank" rel="noopener">Delhi Census history ↗</a><a href="https://www.theory.tifr.res.in/bombay/faq.html" target="_blank" rel="noopener">Mumbai name history ↗</a></div></footer>
+  </div>
+  <dialog id="aboutDialog"><button id="closeAbout" class="dialog-close" aria-label="Close">×</button><div class="eyebrow">ABOUT THE ATLAS</div><h2>What is in a name?</h2><p>Naamakaran maps documented city names and explains why they changed. Some names are translations or colonial spellings; others belong to older settlements or local traditions. They are not always a single, uninterrupted chain.</p><p>The first edition focuses on selected cities with well documented histories. It is designed to grow as individual entries are researched and checked.</p><button id="dialogExplore" class="primary-button">Explore the map</button></dialog>
+  <script src="assets/leaflet.js"></script>
+  <script src="assets/leaflet.markercluster.js"></script>
+  <script src="assets/india-states.js"></script>
+  <script src="data.js"></script><script src="assets/expanded-data.js"></script><script src="app.js"></script>
+</body>
+</html>

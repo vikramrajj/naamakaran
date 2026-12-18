@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "thoothukudi",
+    "name": "Thoothukudi",
+    "state": "Tamil Nadu",
+    "region": "south",
+    "lat": 8.8056,
+    "lng": 78.145,
+    "kind": "language",
+    "summary": "Thoothukudi is the Tamil name of the pearl-fishing port long rendered Tuticorin in European and British records. The district changed names in 1997; a separate city-level renaming date is not established by the cited record.",
+    "why": "The modern spelling follows Tamil usage more closely. District administrative records show a 1997 change to Thoothukudi District, but that should not be mistaken for a documented municipal renaming on the same date.",
+    "phonetics": "Tuticorin is an established European spelling for the Tamil port name Thoothukudi. The two written forms differ substantially, but the available district history does not document each intermediate pronunciation; the origin of Thoothukudi itself is debated.",
+    "timeline": [
+      {
+        "era": "Colonial era (16th–20th c.)",
+        "name": "Tuticorin",
+        "note": "European and British East India Company spelling used in port, railway, and Madras Presidency records."
+      },
+      {
+        "era": "Modern official usage",
+        "name": "Thoothukudi",
+        "note": "Standard Tamil-aligned spelling in state and municipal administration."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Thoothukudi District · History",
+        "url": "https://thoothukudi.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "tiruchirappalli",
+    "name": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "region": "south",
+    "lat": 10.8064,
+    "lng": 78.6892,
+    "kind": "language",
+    "summary": "Tiruchirappalli replaces the colonial anglicisation Trichinopoly, while Tiruchi and Trichy persist as everyday short forms.",
+    "why": "British military and Madras Presidency administration standardised the form Trichinopoly during the Carnatic Wars and nineteenth-century railway expansion. Post-independence administration restored the Tamil form Tiruchirappalli, while the Early Chola capital Woraiyur (Uraiyur) survives as a historic quarter inside the modern city rather than a straight synonym for the whole city.",
+    "phonetics": "Trichinopoly is the established English rendering of Tiruchirappalli. Tiruchi and Trichy are still common spoken shortenings. The English ending should not be read as evidence for a Greek place-name suffix.",
+    "timeline": [
+      {
+        "era": "Early historic quarter",
+        "name": "Woraiyur (Uraiyur)",
+        "note": "Early Chola capital from around 300 BCE, now an inner neighborhood within present-day Tiruchirappalli rather than a separate renaming.",
+        "tag": "parallel"
+      },
+      {
+        "era": "Colonial era",
+        "name": "Trichinopoly",
+        "note": "Anglicised administrative and military spelling used under the Madras Presidency."
+      },
+      {
+        "era": "Post-independence usage",
+        "name": "Tiruchirappalli",
+        "note": "Official Tamil-grounded spelling; shortened locally and on railways as Tiruchi or Trichy."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tiruchirappalli District · History",
+        "url": "https://tiruchirappalli.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "thanjavur",
+    "name": "Thanjavur",
+    "state": "Tamil Nadu",
+    "region": "south",
+    "lat": 10.7869,
+    "lng": 79.1378,
+    "kind": "language",
+    "summary": "Thanjavur is the Tamil form of the former Chola capital long spelled Tanjore in British English records.",
+    "why": "Colonial administrators and cartographers rendered the Kaveri delta capital as Tanjore throughout Madras Presidency rule. Independent India and Tamil Nadu standardised the spelling Thanjavur in official records, though Tanjore survives in cultural labels such as Tanjore painting.",
+    "phonetics": "Tanjore is a colonial English rendering of Tamil Thanjavur. The modern spelling preserves more of the local syllables and the -ur ending; the source does not establish a dated sequence of individual sound changes.",
+    "timeline": [
+      {
+        "era": "Medieval & early modern usage",
+        "name": "Thanjavur",
+        "note": "Tamil name of the imperial Chola, Nayak, and Thanjavur Maratha capital."
+      },
+      {
+        "era": "Colonial era",
+        "name": "Tanjore",
+        "note": "Anglicised administrative spelling used in British maps and gazetteers."
+      },
+      {
+        "era": "Post-independence usage",
+        "name": "Thanjavur",
+        "note": "Standard official English spelling; Tanjore remains common in art and heritage names."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Thanjavur District · History",
+        "url": "https://thanjavur.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "tirunelveli",
+    "name": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "region": "south",
+    "lat": 8.7136,
+    "lng": 77.7567,
+    "kind": "language",
+    "summary": "Tirunelveli replaced the colonial spelling Tinnevelly, while Nellai serves as a longstanding regional Tamil name.",
+    "why": "When the East India Company formed the district in 1790, British records used Tinnevelly alongside the adjacent garrison town of Palayamkottai. Later administrative usage restored the Tamil form Tirunelveli; Nellai appears in Nayak-era regional usage ('Nellai Semai') as a parallel poetic and local form rather than a separate settlement.",
+    "phonetics": "Tinnevelly is the older English spelling, while Tirunelveli follows the Tamil name more closely. Nellai is a familiar short form that coexists with the full name; accounts of the name’s original meaning are traditional.",
+    "timeline": [
+      {
+        "era": "Precolonial & Nayak usage",
+        "name": "Tirunelveli / Nellai",
+        "note": "Tamil temple-town name attested in Devaram hymns and post-11th-century inscriptions; Nellai is a parallel regional short form.",
+        "tag": "parallel"
+      },
+      {
+        "era": "Colonial era (from 1790)",
+        "name": "Tinnevelly",
+        "note": "Anglicised spelling used in East India Company and Madras Presidency district records alongside twin garrison town Palayamkottai."
+      },
+      {
+        "era": "Post-independence usage",
+        "name": "Tirunelveli",
+        "note": "Standard official English spelling in Tamil Nadu."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tirunelveli District · History",
+        "url": "https://tirunelveli.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "udhagamandalam",
+    "name": "Udhagamandalam",
+    "state": "Tamil Nadu",
+    "region": "south",
+    "lat": 11.41,
+    "lng": 76.7,
+    "kind": "language",
+    "summary": "Udhagamandalam is the formal name of the Nilgiris hill station long called Ootacamund in English; Ooty remains the everyday short name. The exact historical derivation is debated.",
+    "why": "The formal name differs from the colonial Ootacamund and everyday Ooty. The available official district source does not establish a precise legal renaming date or one settled precolonial source form.",
+    "phonetics": "Ootacamund was a colonial rendering of a local Nilgiri place name, and Ooty remains a short everyday form. Udhagamandalam is the formal modern name; accounts differ on the precise earlier Toda or Badaga form and its relationship to the literary name.",
+    "timeline": [
+      {
+        "era": "Colonial era (1820s onward)",
+        "name": "Ootacamund / Ooty",
+        "note": "British hill-station spelling derived from local Toda/Badaga settlement terms; Ooty became the enduring short form."
+      },
+      {
+        "era": "Modern official usage",
+        "name": "Udhagamandalam",
+        "note": "Formal Tamil Nadu administrative name, while Ooty remains widely used in everyday speech."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nilgiris District · History",
+        "url": "https://nilgiris.nic.in/history/"
+      },
+      {
+        "label": "The Hindu · Udhagamandalam 1972 renaming",
+        "url": "https://www.thehindu.com/news/cities/Coimbatore/cm-vijay-urged-to-rename-udhagamandalam/article71237601.ece"
+      }
+    ]
+  },
+  {
+    "id": "kanchipuram",
+    "name": "Kanchipuram",
+    "state": "Tamil Nadu",
+    "region": "south",
+    "lat": 12.832,
+    "lng": 79.7037,
+    "kind": "language",
+    "summary": "Kanchipuram is the standard form of the ancient Pallava capital rendered Conjeeveram in colonial English.",
+    "why": "European traders and British Madras Presidency officials wrote the temple city's name as Conjeeveram or Conjeevaram. Modern administration uses Kanchipuram (also spelled Kancheepuram in district usage), alongside the ancient short form Kanchi.",
+    "phonetics": "Conjeeveram is a colonial English rendering of Kanchipuram; Kancheepuram is another Roman spelling in use. The forms show how a Tamil/Sanskrit name was transcribed by different writers, but a precise consonant-by-consonant path is not established by the district history.",
+    "timeline": [
+      {
+        "era": "Classical & medieval usage",
+        "name": "Kanchi / Kanchipuram",
+        "note": "Capital of Tondaimandalam and the Pallavas; Kanchi remains a common literary and local short form.",
+        "tag": "parallel"
+      },
+      {
+        "era": "Colonial era",
+        "name": "Conjeeveram",
+        "note": "Anglicised spelling used in East India Company and Madras Presidency records."
+      },
+      {
+        "era": "Post-independence usage",
+        "name": "Kanchipuram",
+        "note": "Current standard spelling (also seen as Kancheepuram in Tamil Nadu district portals)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kancheepuram District · History",
+        "url": "https://kancheepuram.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "nagapattinam",
+    "name": "Nagapattinam",
+    "state": "Tamil Nadu",
+    "region": "south",
+    "lat": 10.7672,
+    "lng": 79.8449,
+    "kind": "language",
+    "summary": "Nagapattinam replaces the Portuguese, Dutch, and British colonial spelling Negapatam on the Coromandel Coast.",
+    "why": "A major Chola-era port linked to Sri Lanka and Southeast Asia, the town had medieval Tamil epithets such as Cholakula Vallipattinam before European traders anglicised it as Negapatam. Modern Tamil Nadu administration uses Nagapattinam, and the separate district was carved out of Thanjavur in 1991.",
+    "phonetics": "Negapatam is an older European spelling of Nagapattinam. The modern Roman form more visibly preserves the Tamil -pattinam ending, meaning a port town; explanations of the first element vary.",
+    "timeline": [
+      {
+        "era": "Medieval Chola usage",
+        "name": "Cholakula Vallipattinam / Nagapattinam",
+        "note": "Chola maritime hub; Buddhist texts also record the name Padarithitha for part of the settlement area.",
+        "tag": "tradition"
+      },
+      {
+        "era": "Colonial era",
+        "name": "Negapatam",
+        "note": "Portuguese, Dutch, and British trading and administrative spelling."
+      },
+      {
+        "era": "Post-independence usage",
+        "name": "Nagapattinam",
+        "note": "Official Tamil-grounded spelling; became headquarters of its own district in 1991."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nagapattinam District · History",
+        "url": "https://nagapattinam.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "kanniyakumari",
+    "name": "Kanniyakumari",
+    "state": "Tamil Nadu",
+    "region": "south",
+    "lat": 8.0883,
+    "lng": 77.5385,
+    "kind": "historical",
+    "summary": "Kanniyakumari (or Kanyakumari) was known to European navigators and colonial maps as Cape Comorin.",
+    "why": "Classical Greek accounts already noted a southern harbor called Komari, and Portuguese, Dutch, and British sailors adapted Kumari into Cape Comorin for the headland. After the Tamil-speaking southern taluks of Travancore merged with Madras State in 1956, Kanniyakumari became the official district and town name, though Kanyakumari remains widespread in English.",
+    "phonetics": "Cape Comorin was a maritime European name for the cape and settlement associated with Kumari. Kanniyakumari and Kanyakumari are current Roman spellings; the doubled n reflects a Tamil-oriented transliteration rather than a new city.",
+    "timeline": [
+      {
+        "era": "Classical maritime accounts",
+        "name": "Komari",
+        "note": "Harbor and southern headland mentioned in Greek geographical accounts such as Eratosthenes."
+      },
+      {
+        "era": "Colonial era",
+        "name": "Cape Comorin",
+        "note": "European maritime and British-era English name for the southern tip."
+      },
+      {
+        "era": "1956 onward",
+        "name": "Kanniyakumari",
+        "note": "Official Tamil Nadu spelling upon merger into Madras State; Kanyakumari remains a common variant."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kanniyakumari District · History",
+        "url": "https://kanniyakumari.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "tharangambadi",
+    "name": "Tharangambadi",
+    "state": "Tamil Nadu",
+    "region": "south",
+    "lat": 11.0292,
+    "lng": 79.8494,
+    "kind": "historical",
+    "summary": "Tharangambadi is the Tamil coastal town known as Tranquebar during more than two centuries of Danish rule.",
+    "why": "After Danish envoy Ove Gjedde secured a 1620 treaty with the Nayak of Thanjavur, Fort Dansborg became the center of Danish India under the name Tranquebar until its 1845 sale to Britain. Today Tharangambadi is the official town and taluk name in Mayiladuthurai District, while Tranquebar survives in heritage usage.",
+    "phonetics": "Tranquebar is the Danish-era European name for Tamil Tharangambadi. The names refer to the same coastal settlement, but the exact chain of sound adaptations through European languages is not established by the local source.",
+    "timeline": [
+      {
+        "era": "Medieval & local Tamil usage",
+        "name": "Tharangambadi",
+        "note": "Tamil coastal settlement name recorded alongside older regional references such as Kulasekarapattinam."
+      },
+      {
+        "era": "1620–1845 (Danish) & British era",
+        "name": "Tranquebar",
+        "note": "Danish colonial port name centered on Fort Dansborg, continued in British usage after 1845."
+      },
+      {
+        "era": "Modern official usage",
+        "name": "Tharangambadi",
+        "note": "Official Tamil Nadu town and taluk name."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mayiladuthurai District · Tharangambadi",
+        "url": "https://mayiladuthurai.nic.in/tourist-place/tharangambadi/"
+      },
+      {
+        "label": "Karaikal District · Tharangambadi Heritage",
+        "url": "https://karaikal.gov.in/tourist-place/tharangambadi/"
+      }
+    ]
+  },
+  {
+    "id": "mayiladuthurai",
+    "name": "Mayiladuthurai",
+    "state": "Tamil Nadu",
+    "region": "south",
+    "lat": 11.1019,
+    "lng": 79.65,
+    "kind": "official",
+    "summary": "Mayavaram was officially renamed Mayiladuthurai by a 1982 Tamil Nadu government ordinance.",
+    "why": "Known historically as Mayurapuram and in colonial and post-independence administration as Mayavaram (or Mayuram), the town took its modern name from the sacred Tamil name Mayiladuthurai ('place where the peacock danced'). In 2020, it also became headquarters of the newly formed Mayiladuthurai District.",
+    "phonetics": "Mayavaram and Mayuram are older administrative forms; Mayiladuthurai is the present Tamil name. Their relationship involves both Tamil and Sanskritised naming traditions, so the 1982 decision is better understood as an official choice of name than a simple sound change.",
+    "timeline": [
+      {
+        "era": "Precolonial & colonial era",
+        "name": "Mayurapuram / Mayavaram",
+        "note": "Sanskritised and colonial-era administrative names used into the late twentieth century."
+      },
+      {
+        "era": "1982",
+        "name": "Mayiladuthurai",
+        "note": "Officially renamed by a Tamil Nadu government ordinance under Chief Minister M. G. Ramachandran."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mayiladuthurai District · History",
+        "url": "https://mayiladuthurai.nic.in/history/"
+      },
+      {
+        "label": "Mayiladuthurai Municipality · 1982 order in annual report",
+        "url": "https://www.tnurbantree.tn.gov.in/mayiladuthurai/wp-content/uploads/sites/66/2020/05/Admin-2017-18.pdf"
+      }
+    ]
+  },
+  {
+    "id": "thrissur",
+    "name": "Thrissur",
+    "state": "Kerala",
+    "region": "south",
+    "lat": 10.5276,
+    "lng": 76.2144,
+    "kind": "official",
+    "summary": "Thrissur officially replaced the anglicised spelling Trichur in Kerala's 1990 place-name order.",
+    "why": "District records explain Thrissur as a contraction of Malayalam Thrissivaperoor ('town of the Sacred Shiva'), centered on the Vadakkunnathan Temple. Under British and earlier post-independence English usage it was written Trichur until Kerala's 1990 Revenue Department order standardised Thrissur.",
+    "phonetics": "Trichur is an older English rendering of Malayalam Thrissur. The fuller ceremonial name Thrissivaperoor is also associated with the city; it should not be treated as a precisely dated phonetic step.",
+    "timeline": [
+      {
+        "era": "Malayalam & literary usage",
+        "name": "Thrissivaperoor / Thrissur",
+        "note": "Traditional Malayalam name linked to the Vadakkunnathan Temple; Vrishabhadripuram appears in older Sanskrit tradition.",
+        "tag": "tradition"
+      },
+      {
+        "era": "Colonial & post-1949 usage",
+        "name": "Trichur",
+        "note": "Anglicised administrative spelling used before 1990."
+      },
+      {
+        "era": "1990",
+        "name": "Thrissur",
+        "note": "Official Malayalam-based spelling adopted under Kerala Government Order (P) No. 133/90/RD."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Thrissur District · Profile",
+        "url": "https://thrissur.nic.in/en/district-profile/"
+      },
+      {
+        "label": "Alappuzha District · History (citing GO 133/90/RD)",
+        "url": "https://alappuzha.nic.in/history/"
+      },
+      {
+        "label": "Government of Kerala · 1990 place-name notification",
+        "url": "https://lsgkerala.gov.in/htm/pr_magazine/Panchayat_raj_200911.pdf"
+      }
+    ]
+  },
+  {
+    "id": "kollam",
+    "name": "Kollam",
+    "state": "Kerala",
+    "region": "south",
+    "lat": 8.8851,
+    "lng": 76.5914,
+    "kind": "official",
+    "summary": "The historic Malabar Coast port known in English as Quilon officially reverted to its Malayalam name Kollam in 1990.",
+    "why": "European traders from the Portuguese onward adapted Kollam as Coulão and Quilon during centuries of pepper trade. Kerala's 1990 Revenue Department notification adopted Kollam officially; the older name Desinganadu refers to the historic Venad/Jayasimha principality associated with the area.",
+    "phonetics": "Quilon is a European and colonial name for the port known locally as Kollam. The two names coexisted for centuries; the 1990 official spelling followed Malayalam usage. Several explanations of Kollam’s older origin remain unsettled.",
+    "timeline": [
+      {
+        "era": "Medieval Venad usage",
+        "name": "Desinganadu / Kollam",
+        "note": "Desinganadu was an old regional name tied to King Jayasimha, alongside the port name Kollam.",
+        "tag": "parallel"
+      },
+      {
+        "era": "Colonial era",
+        "name": "Quilon",
+        "note": "European and British English spelling used in trade and Travancore/Kerala administration."
+      },
+      {
+        "era": "1990",
+        "name": "Kollam",
+        "note": "Official Malayalam-based spelling adopted under Kerala's 1990 place-name order."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kollam District · History",
+        "url": "https://kollam.nic.in/history/"
+      },
+      {
+        "label": "Alappuzha District · History (citing GO 133/90/RD)",
+        "url": "https://alappuzha.nic.in/history/"
+      },
+      {
+        "label": "Government of Kerala · 1990 place-name notification",
+        "url": "https://lsgkerala.gov.in/htm/pr_magazine/Panchayat_raj_200911.pdf"
+      }
+    ]
+  },
+  {
+    "id": "kannur",
+    "name": "Kannur",
+    "state": "Kerala",
+    "region": "south",
+    "lat": 11.8745,
+    "lng": 75.3704,
+    "kind": "official",
+    "summary": "Cannanore was officially changed to the Malayalam form Kannur in Kerala's 1990 spelling reform.",
+    "why": "Capital of the Kolathiri Rajas and site of Portuguese St. Angelo Fort (1505) and later British Malabar administration, the port was long known in English as Cannanore. Kerala formally restored Kannur in 1990 to match local Malayalam pronunciation.",
+    "phonetics": "Cannanore is the older English spelling of Malayalam Kannur. The modern form follows the local name more closely, including its -ur ending; the derivation of Kann- is debated.",
+    "timeline": [
+      {
+        "era": "Malayalam usage",
+        "name": "Kannur",
+        "note": "Local Malayalam name of the North Malabar port and Kolathiri seat."
+      },
+      {
+        "era": "Colonial era",
+        "name": "Cannanore",
+        "note": "European and British Malabar administrative spelling."
+      },
+      {
+        "era": "1990",
+        "name": "Kannur",
+        "note": "Official English spelling adopted under Kerala Government Order (P) No. 133/90/RD."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kannur District · History",
+        "url": "https://kannur.nic.in/history/"
+      },
+      {
+        "label": "Alappuzha District · History (citing GO 133/90/RD)",
+        "url": "https://alappuzha.nic.in/history/"
+      },
+      {
+        "label": "Government of Kerala · 1990 place-name notification",
+        "url": "https://lsgkerala.gov.in/htm/pr_magazine/Panchayat_raj_200911.pdf"
+      }
+    ]
+  },
+  {
+    "id": "alappuzha",
+    "name": "Alappuzha",
+    "state": "Kerala",
+    "region": "south",
+    "lat": 9.49,
+    "lng": 76.33,
+    "kind": "official",
+    "summary": "The backwater port known in colonial English as Alleppey became Alappuzha officially in 1990.",
+    "why": "Developed as a planned port town under Travancore Diwan Raja Kesavadas in the late eighteenth century, the town was widely called Alleppey in British trade and tourism ('Venice of the East'). Kerala's GO(P) No. 133/90/RD dated 7 February 1990 officially replaced Alleppey with Alappuzha.",
+    "phonetics": "Alleppey is an older English name for Alappuzha. The Malayalam spelling includes zh, commonly used to represent a sound that has no simple English-letter equivalent; the English form simplified the name rather than recording every local sound.",
+    "timeline": [
+      {
+        "era": "Malayalam usage",
+        "name": "Alappuzha",
+        "note": "Local Malayalam geographical name for the coastal backwater town."
+      },
+      {
+        "era": "Colonial & 20th-century English",
+        "name": "Alleppey",
+        "note": "Anglicised spelling used in Travancore trade and British records."
+      },
+      {
+        "era": "1990",
+        "name": "Alappuzha",
+        "note": "Officially notified via Kerala GO(P) No. 133/90/RD dated 7 February 1990."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alappuzha District · History",
+        "url": "https://alappuzha.nic.in/history/"
+      },
+      {
+        "label": "Government of Kerala · 1990 place-name notification",
+        "url": "https://lsgkerala.gov.in/htm/pr_magazine/Panchayat_raj_200911.pdf"
+      }
+    ]
+  },
+  {
+    "id": "palakkad",
+    "name": "Palakkad",
+    "state": "Kerala",
+    "region": "south",
+    "lat": 10.775,
+    "lng": 76.651,
+    "kind": "official",
+    "summary": "Palakkad officially replaced the anglicised colonial spelling Palghat in Kerala's 1990 place-name order.",
+    "why": "Positioned at the mountain pass through the Western Ghats, the town appeared as Palghat in Mysore-era treaties and British Malabar records (William Logan also noted a possible early Pallava reference to 'Palakada'). Kerala adopted Palakkad officially in 1990, though Palghat lingers in railway and historical references.",
+    "phonetics": "Palghat and Palakkad refer to the same Kerala town. Palakkad follows Malayalam spelling more closely; linking the old English form to the word ghat is tempting but is not a documented step in the cited district account.",
+    "timeline": [
+      {
+        "era": "Early historical mention",
+        "name": "Palakada / Palakkad",
+        "note": "Malayalam name; William Logan's Malabar Manual noted a possible early Pallava link to 'Palakada', though identification is uncertain.",
+        "tag": "debated"
+      },
+      {
+        "era": "Mysore & British Malabar era",
+        "name": "Palghat",
+        "note": "Anglicised spelling used in colonial treaties and Madras Presidency records."
+      },
+      {
+        "era": "1990",
+        "name": "Palakkad",
+        "note": "Official Malayalam-grounded spelling adopted under Kerala's 1990 renaming order."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Palakkad District · History",
+        "url": "https://palakkad.nic.in/history/"
+      },
+      {
+        "label": "Alappuzha District · History (citing GO 133/90/RD)",
+        "url": "https://alappuzha.nic.in/history/"
+      },
+      {
+        "label": "Government of Kerala · 1990 place-name notification",
+        "url": "https://lsgkerala.gov.in/htm/pr_magazine/Panchayat_raj_200911.pdf"
+      }
+    ]
+  },
+  {
+    "id": "thalassery",
+    "name": "Thalassery",
+    "state": "Kerala",
+    "region": "south",
+    "lat": 11.7491,
+    "lng": 75.489,
+    "kind": "language",
+    "summary": "Thalassery is the Malayalam form of the Malabar spice port long written Tellicherry in British East India Company records.",
+    "why": "The English built a trading factory here in 1683 and Thalassery Fort in 1708, making Tellicherry a major British Malabar municipality in 1866. Modern Kerala administration uses Thalassery, while Tellicherry survives in spice trade labels such as Tellicherry black pepper.",
+    "phonetics": "Tellicherry is the former English spelling of Thalassery, a port name still found in historical records and products. The Malayalam-oriented spelling represents the local name more closely; proposed etymologies vary.",
+    "timeline": [
+      {
+        "era": "Colonial era (1683 onward)",
+        "name": "Tellicherry",
+        "note": "British East India Company factory, fort, and Madras Presidency municipality spelling."
+      },
+      {
+        "era": "Modern Kerala usage",
+        "name": "Thalassery",
+        "note": "Standard Malayalam-aligned official spelling; Tellicherry remains in trade and heritage usage."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Thalassery Municipality · Heritage",
+        "url": "https://thalasserymunicipality.lsgkerala.gov.in/en/node/104"
+      },
+      {
+        "label": "Kannur District · History",
+        "url": "https://kannur.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "kodungallur",
+    "name": "Kodungallur",
+    "state": "Kerala",
+    "region": "south",
+    "lat": 10.2338,
+    "lng": 76.1946,
+    "kind": "historical",
+    "summary": "Kodungallur carries layers of Chera, European, and classical history, having been written Cranganore in colonial records and long linked to medieval Mahodayapuram.",
+    "why": "Kodungallur was the medieval Chera capital Mahodayapuram (Makotai) and was known to Portuguese, Dutch, and British powers as Cranganore. Municipal and traditional accounts also associate it with ancient Muziris (Muchiri), though recent archaeological excavations at nearby Pattanam mean scholars treat Muziris as a wider Periyar-estuary port complex rather than strictly identical to modern Kodungallur town.",
+    "phonetics": "Cranganore is a European name for the Kodungallur area, while Mahodayapuram belongs to its Chera capital history. Muziris is associated with this region but its exact site is debated, so these are layered place names rather than a proven phonetic chain.",
+    "timeline": [
+      {
+        "era": "Classical port association",
+        "name": "Muziris / Muchiri",
+        "note": "Ancient spice port traditionally linked with the Kodungallur area; archaeological work at nearby Pattanam keeps its exact core debated.",
+        "tag": "debated"
+      },
+      {
+        "era": "9th–12th c. CE (Later Cheras)",
+        "name": "Mahodayapuram / Makotai",
+        "note": "Imperial Chera capital centered in the Kodungallur area."
+      },
+      {
+        "era": "Colonial era",
+        "name": "Cranganore",
+        "note": "Portuguese, Dutch, and British rendering used across European maps and fort histories."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Kodungallur",
+        "note": "Standard Malayalam-based municipal and official name."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kodungalloor Municipality · Overview",
+        "url": "https://kodungalloormunicipality.lsgkerala.gov.in/en/lb%20at%20a%20glance"
+      },
+      {
+        "label": "Thrissur District · Profile",
+        "url": "https://thrissur.nic.in/en/district-profile/"
+      }
+    ]
+  },
+  {
+    "id": "puducherry",
+    "name": "Puducherry",
+    "state": "Puducherry",
+    "region": "south",
+    "lat": 11.934,
+    "lng": 79.829,
+    "kind": "language",
+    "summary": "The Union Territory of Pondicherry was officially renamed Puducherry in 2006; the city is now commonly called Puducherry. The legal name of Pondicherry Town was retained in the relevant municipal order.",
+    "why": "The territory-level change favored a Tamil-based name over the French and English colonial forms. The municipality’s retained wording means the territory and town should not be treated as having identical legal name histories.",
+    "phonetics": "Pondichéry and Pondicherry are French and English forms related to Tamil Puducheri/Puducherry, often glossed as “new settlement.” The 2006 law changed the Union Territory’s name; it did not simply record a new way residents began pronouncing the town.",
+    "timeline": [
+      {
+        "era": "Precolonial & Tamil usage",
+        "name": "Puducheri",
+        "note": "Tamil settlement name meaning 'new village/quarter' prior to French expansion."
+      },
+      {
+        "era": "1673–2006",
+        "name": "Pondichéry / Pondicherry",
+        "note": "French and English colonial and post-1954 Union Territory name."
+      },
+      {
+        "era": "2006 (Union Territory)",
+        "name": "Puducherry",
+        "note": "The Union Territory adopted the new legal name; a municipal order retained “Pondicherry Town” for the town.",
+        "tag": "scope differs"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Puducherry District · History",
+        "url": "https://puducherry-dt.gov.in/history/"
+      },
+      {
+        "label": "Government of Puducherry · Pondicherry Alteration of Name Act, 2006 (PDF)",
+        "url": "https://dpar.py.gov.in/Archives/Puducherry_Related/Pondicherry_as_Puducherry.pdf"
+      },
+      {
+        "label": "Puducherry municipal order · Town name retained",
+        "url": "https://sec.py.gov.in/sites/default/files/compendiumvol-ii-municipality.pdf"
+      }
+    ]
+  },
+  {
+    "id": "karaikal",
+    "name": "Karaikal",
+    "state": "Puducherry",
+    "region": "south",
+    "lat": 10.9217,
+    "lng": 79.8328,
+    "kind": "language",
+    "summary": "Karaikal aligns the Tamil coastal enclave's English spelling more closely with local usage than the French colonial spelling Karikal.",
+    "why": "Acquired by France from Thanjavur in 1739 and incorporated into the Indian Union in 1954, the town was administered under French law as Karikal (Municipalité de Karikal). Current Puducherry Union Territory administration uses Karaikal, reflecting the Tamil diphthong -ai-.",
+    "phonetics": "Karikal is a French-era spelling and Karaikal is the common modern Roman form of the Tamil place name. The second spelling shows the diphthong more clearly, but the district source lists competing explanations of the name’s origin.",
+    "timeline": [
+      {
+        "era": "Chola & early Tamil usage",
+        "name": "Karaikal",
+        "note": "Tamil coastal trading town associated with 6th-century poet-saint Karaikal Ammaiyar."
+      },
+      {
+        "era": "1739–1954 (French enclave)",
+        "name": "Karikal",
+        "note": "French administrative spelling used in colonial decrees and municipal records."
+      },
+      {
+        "era": "Post-1954 usage",
+        "name": "Karaikal",
+        "note": "Official English spelling in the Union Territory of Puducherry."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Karaikal District · General Information",
+        "url": "https://karaikal.gov.in/general-information/"
+      }
+    ]
+  },
+  {
+    "id": "mahe",
+    "name": "Mahe",
+    "state": "Puducherry",
+    "region": "south",
+    "lat": 11.7011,
+    "lng": 75.5367,
+    "kind": "historical",
+    "summary": "Mahe preserves the French colonial enclave name alongside its longstanding Malayalam name Mayyazhi.",
+    "why": "Mahe district history notes that prior to French settlement in 1721–1725 the place was known locally as Mayyazhi under the Kadathanadu ruler. Unlike many Indian renamings, Mahe remains the official English name in Puducherry UT today while Mayyazhi continues as a living Malayalam parallel name.",
+    "phonetics": "Malayalam Mayyazhi and French Mahé/Mahe coexist as names for this enclave. They should be shown as parallel language forms; the source does not prove a single sound-by-sound derivation from one to the other.",
+    "timeline": [
+      {
+        "era": "Malayalam usage",
+        "name": "Mayyazhi",
+        "note": "Native Malayalam name of the coastal enclave, still actively used in Kerala and Malayalam literature.",
+        "tag": "parallel"
+      },
+      {
+        "era": "1721 onward",
+        "name": "Mahé / Mahe",
+        "note": "French colonial spelling adopted on European maps and retained officially after transfer to India in 1954."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mahe District · History",
+        "url": "https://mahe.gov.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "vijayawada",
+    "name": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "region": "south",
+    "lat": 16.5144,
+    "lng": 80.6192,
+    "kind": "language",
+    "summary": "Vijayawada is the official name of the Krishna River city recorded as Bezawada or Bezwada during British administration.",
+    "why": "Qutb Shahi and British Madras Presidency records commonly referred to the river crossing and railway junction as Bezwada or Bezawada. Post-independence Andhra Pradesh standardised the Sanskritised Telugu form Vijayawada, now headquarters of NTR District.",
+    "phonetics": "Bezawada or Bezwada is the colonial and colloquial form, while Vijayawada is the formal Telugu/Sanskritic name. They may reflect related local speech, but the exact historical order and phonetic mechanism remain debated.",
+    "timeline": [
+      {
+        "era": "Precolonial & colonial usage",
+        "name": "Bezawada / Bezwada",
+        "note": "Vernacular and British administrative spelling used in Madras Presidency and railway records."
+      },
+      {
+        "era": "Post-independence usage",
+        "name": "Vijayawada",
+        "note": "Standard official English name in Andhra Pradesh."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NTR District · History",
+        "url": "https://ntr.ap.gov.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "rajamahendravaram",
+    "name": "Rajamahendravaram",
+    "state": "Andhra Pradesh",
+    "region": "south",
+    "lat": 17.0091,
+    "lng": 81.7784,
+    "kind": "official",
+    "summary": "Andhra Pradesh initiated the official renaming of Rajahmundry to its older name Rajamahendravaram in October 2015.",
+    "why": "Founded in the eleventh century and associated with the Eastern Chalukya king Rajaraja Narendra (and the title Rajamahendra), the Godavari city was anglicised as Rajahmundry under British rule. In October 2015, the state government issued G.O.Ms.No. 1017 to restore Rajamahendravaram across city and revenue divisions.",
+    "phonetics": "Rajahmundry is a contracted English rendering of the older Rajamahendravaram. The longer modern official form restores syllables visible in historical records; a precise sequence of reductions is not documented in the district account.",
+    "timeline": [
+      {
+        "era": "Medieval Eastern Chalukya usage",
+        "name": "Rajamahendravaram / Rajamahendrapuram",
+        "note": "Historical name associated with Eastern Chalukya ruler Rajaraja Narendra."
+      },
+      {
+        "era": "Colonial era",
+        "name": "Rajahmundry",
+        "note": "Anglicised Madras Presidency and post-independence spelling until 2015."
+      },
+      {
+        "era": "2015",
+        "name": "Rajamahendravaram",
+        "note": "Andhra Pradesh issued G.O.Ms.No. 1017 in October 2015 to officially rename the city and revenue units."
+      }
+    ],
+    "sources": [
+      {
+        "label": "East Godavari District · About",
+        "url": "https://eastgodavari.ap.gov.in/about-district/"
+      },
+      {
+        "label": "The Hindu · Rajahmundry is now Rajamahendravaram (2015)",
+        "url": "https://www.thehindu.com/news/cities/Vijayawada/rajahmundry-is-now-rajamahendravaram/article7773072.ece"
+      }
+    ]
+  },
+  {
+    "id": "kadapa",
+    "name": "Kadapa",
+    "state": "Andhra Pradesh",
+    "region": "south",
+    "lat": 14.4698,
+    "lng": 78.824,
+    "kind": "official",
+    "summary": "Andhra Pradesh officially changed the English spelling from Cuddapah to Kadapa on 19 August 2005.",
+    "why": "Attested in inscriptions near the close of the tenth century, the town's name is linked by district history to Telugu gadapa ('threshold') as a gateway for pilgrims heading to Tirupati. British administration wrote it Cuddapah until the 2005 spelling update (later the district became YSR Kadapa District).",
+    "phonetics": "Cuddapah is an older English transcription of Kadapa. Roman spellings differ in the first vowel and final letters, while Kadapa follows contemporary Telugu usage more closely; early records also show Gadapa.",
+    "timeline": [
+      {
+        "era": "10th century onward",
+        "name": "Kadapa / Gadapa",
+        "note": "Attested in inscriptions and associated with Telugu 'gadapa' (threshold) along the route to Tirupati."
+      },
+      {
+        "era": "Colonial era to 2005",
+        "name": "Cuddapah",
+        "note": "Anglicised British and post-independence spelling used for the town and collectorate."
+      },
+      {
+        "era": "2005",
+        "name": "Kadapa",
+        "note": "Official English spelling adopted by the Government of Andhra Pradesh on 19 August 2005."
+      }
+    ],
+    "sources": [
+      {
+        "label": "YSR Kadapa District · History",
+        "url": "https://kadapa.ap.gov.in/histori/"
+      },
+      {
+        "label": "YSR Kadapa District · About District",
+        "url": "https://kadapa.ap.gov.in/about-district/"
+      }
+    ]
+  },
+  {
+    "id": "kakinada",
+    "name": "Kakinada",
+    "state": "Andhra Pradesh",
+    "region": "south",
+    "lat": 16.9661,
+    "lng": 82.255,
+    "kind": "language",
+    "summary": "Kakinada is the Telugu name of the Godavari-delta seaport recorded in colonial censuses and trade as Cocanada.",
+    "why": "Growing into a major East Coast port after nearby Coringa silted up, the town was listed as Cocanada in nineteenth- and early twentieth-century Madras Presidency and Census of India records. Post-independence administration adopted Kakinada, though older commercial landmarks such as the Cocanada Chamber of Commerce retain the colonial spelling.",
+    "phonetics": "Cocanada is a colonial English spelling associated with Kakinada. The modern form follows Telugu usage; proposed deeper derivations are uncertain and the available source does not trace every sound change.",
+    "timeline": [
+      {
+        "era": "Colonial era",
+        "name": "Cocanada",
+        "note": "Anglicised spelling used in Madras Presidency administration, port trade, and pre-1947 census reports."
+      },
+      {
+        "era": "Post-independence usage",
+        "name": "Kakinada",
+        "note": "Standard Telugu-based official name; headquarters of Kakinada District formed in 2022."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kakinada District · History",
+        "url": "https://kakinada.ap.gov.in/history/"
+      },
+      {
+        "label": "Census of India · 1941 Madras/Agency tables (Cocanada)",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/28024/download/31206/24145_1941_ADM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "machilipatnam",
+    "name": "Machilipatnam",
+    "state": "Andhra Pradesh",
+    "region": "south",
+    "lat": 16.1813,
+    "lng": 81.1302,
+    "kind": "language",
+    "summary": "Machilipatnam was long rendered Masulipatam or Masulipatnam in European factory records, while Bandar remains a parallel local name.",
+    "why": "One of the earliest European trading posts on the Coromandel Coast—where the English set up a factory in 1611 under Golconda patronage—the town appeared as Masulipatam in East India Company and Krishna collectorate records. Modern Andhra Pradesh uses Machilipatnam, alongside the Persian-origin port name Bandar ('port') still common locally.",
+    "phonetics": "Masulipatam and Masulipatnam are European renderings of Machilipatnam. Bandar is a separate parallel name meaning port, not a phonetic intermediate; the modern form restores the longer -patnam ending.",
+    "timeline": [
+      {
+        "era": "Qutb Shahi & local usage",
+        "name": "Bandar / Machilipatnam",
+        "note": "Bandar ('port') coexisted as a parallel vernacular name alongside Machilipatnam.",
+        "tag": "parallel"
+      },
+      {
+        "era": "Colonial era (1611 onward)",
+        "name": "Masulipatam / Masulipatnam",
+        "note": "European trading and British collectorate spellings in Krishna District records."
+      },
+      {
+        "era": "Post-independence usage",
+        "name": "Machilipatnam",
+        "note": "Current official administrative name."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Krishna District · History",
+        "url": "https://krishna.ap.gov.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "srikakulam",
+    "name": "Srikakulam",
+    "state": "Andhra Pradesh",
+    "region": "south",
+    "lat": 18.3,
+    "lng": 83.9,
+    "kind": "language",
+    "summary": "Srikakulam is the standard Telugu-Sanskrit form of the Northern Circars town known under British rule as Chicacole.",
+    "why": "Capital of a historic Northern Circar under Qutb Shahi and Mughal administration (when Gulshanabad also appeared in Indo-Persian records), the town was entered in British Madras Presidency maps and gazetteers as Chicacole. It became headquarters of Srikakulam District in 1950 under the restored name Srikakulam.",
+    "phonetics": "Chicacole is the colonial English form associated with Srikakulam. The written forms differ markedly, but the cited history does not establish a stepwise sound change; Gulshanabad is a separate historical name.",
+    "timeline": [
+      {
+        "era": "Qutb Shahi & Mughal era",
+        "name": "Srikakulam / Gulshanabad",
+        "note": "Seat of the Srikakulam/Chicacole Sarkar; Gulshanabad appears in Indo-Persian administrative usage.",
+        "tag": "parallel"
+      },
+      {
+        "era": "Colonial era",
+        "name": "Chicacole",
+        "note": "Anglicised spelling used in Ganjam/Madras Presidency records and Imperial Gazetteer entries."
+      },
+      {
+        "era": "Post-independence (from 1950)",
+        "name": "Srikakulam",
+        "note": "Official name upon formation of Srikakulam District."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Srikakulam District · History",
+        "url": "https://srikakulam.ap.gov.in/history/"
+      },
+      {
+        "label": "AP State Survey Report · Srikakulam (PDF)",
+        "url": "https://apsac.ap.gov.in/wp-content/uploads/2025/09/DSR-Reports/srikakulam.pdf"
+      }
+    ]
+  },
+  {
+    "id": "warangal",
+    "name": "Warangal",
+    "state": "Telangana",
+    "region": "south",
+    "lat": 17.9689,
+    "lng": 79.5941,
+    "kind": "historical",
+    "summary": "Warangal evolved from Orugallu, the Kakatiya capital also known in Sanskritic form as Ekasilanagaram.",
+    "why": "Named for the single massive granite hillock around which the Kakatiya fortress rose in the twelfth and thirteenth centuries, the capital was called Orugallu in Telugu and Ekasilanagaram ('city of a single stone') in Sanskritised usage. Adjacent Hanamkonda (Anmakonda) was an earlier Kakatiya seat within the wider urban area rather than a simple prior name for the fort city.",
+    "phonetics": "Orugallu is a Telugu historical name and Ekasilanagaram a Sanskritic form associated with the Kakatiya capital. Warangal is the later standard name; the precise phonetic path between these forms is uncertain.",
+    "timeline": [
+      {
+        "era": "12th–14th c. (Kakatiya capital)",
+        "name": "Orugallu / Ekasilanagaram",
+        "note": "Telugu and Sanskritic names referring to the single granite rock; nearby Hanamkonda was a distinct earlier Kakatiya center.",
+        "tag": "parallel"
+      },
+      {
+        "era": "Early modern to today",
+        "name": "Warangal",
+        "note": "Phonetic evolution adopted in Deccani, Hyderabad State, and modern Telangana usage."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warangal District · History",
+        "url": "https://warangal.telangana.gov.in/history/"
+      },
+      {
+        "label": "The Hindu · The glory of Orugallu",
+        "url": "https://www.thehindu.com/features/metroplus/the-natural-historical-and-architectural-glory-of-warangal-captivates-historians-filmmakers-and-the-regular-tourist/article8004749.ece"
+      }
+    ]
+  },
+  {
+    "id": "nizamabad",
+    "name": "Nizamabad",
+    "state": "Telangana",
+    "region": "south",
+    "lat": 18.672,
+    "lng": 78.094,
+    "kind": "historical",
+    "summary": "Originally known as Indur, the northern Telangana town was renamed Nizamabad under Hyderabad State reorganization.",
+    "why": "District accounts link the older name Indur to fifth-century ruler Indradatta (or Rashtrakuta Indra III in other traditions). When Hyderabad State reorganized districts under Sir Salar Jung I in 1876, Indur became a district and received the Persian-style name Nizamabad ('city of the Nizam'), though district sources vary on whether it honored Asaf Jah VI specifically around 1876 or later railway expansion.",
+    "phonetics": "Indur and Nizamabad are separate names rather than changed pronunciations. Nizamabad uses the Persianate -abad place-name ending, and Indur remains visible in local historical usage.",
+    "timeline": [
+      {
+        "era": "Pre-1876 historical usage",
+        "name": "Indur",
+        "note": "Earlier town and region name traditionally linked to King Indradatta or Rashtrakuta Indra III; etymology remains debated.",
+        "tag": "tradition"
+      },
+      {
+        "era": "Late 19th century (1876 reorg.)",
+        "name": "Nizamabad",
+        "note": "Adopted under Hyderabad State district reorganization; official accounts differ slightly on the exact attribution to Nizam Asaf Jah VI."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nizamabad District · History",
+        "url": "https://nizamabad.telangana.gov.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "mahabubnagar",
+    "name": "Mahabubnagar",
+    "state": "Telangana",
+    "region": "south",
+    "lat": 16.7435,
+    "lng": 77.9923,
+    "kind": "official",
+    "summary": "Formerly known as Palamooru and Rukmammapeta, the town was officially renamed Mahabubnagar on 4 December 1890.",
+    "why": "Made a district headquarters in 1883, the town was renamed in 1890 in honor of Mir Mahbub Ali Khan, Asaf Jah VI, the sixth Nizam of Hyderabad. In Telangana speech and regional identity, the older name Palamoor (Palamooru) remains widely used alongside Mahabubnagar.",
+    "phonetics": "Palamooru and Mahabubnagar are distinct names, not sound variants. The latter commemorates Mahbub Ali Khan; English spellings Mahabub and Mahbub reflect different ways of writing the personal name.",
+    "timeline": [
+      {
+        "era": "Pre-1890 usage",
+        "name": "Palamooru / Rukmammapeta",
+        "note": "Historical Telugu town names; Palamoor remains a prominent regional identity today.",
+        "tag": "parallel"
+      },
+      {
+        "era": "1890 onward",
+        "name": "Mahabubnagar",
+        "note": "Officially renamed on 4 December 1890 in honor of Nizam Mir Mahbub Ali Khan (Asaf Jah VI)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mahabubnagar District · History",
+        "url": "https://mahabubnagar.telangana.gov.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "khammam",
+    "name": "Khammam",
+    "state": "Telangana",
+    "region": "south",
+    "lat": 17.2473,
+    "lng": 80.1514,
+    "kind": "historical",
+    "summary": "Khammam developed phonetically from Kambamettu at the foot of the hill shrine traditionally called Stambhadri.",
+    "why": "Telangana district history traces the town's name to the Narasimhadri hill temple—known in Sanskritised tradition as Stamba Sikhari and Stambhadri ('pillar hill')—whose vertical rock was called kamba in Telugu. The settlement beneath it, Kambamettu (later Khammammett), gradually shortened in administrative usage to Khammam.",
+    "phonetics": "Kambamettu and Khammam are connected in the district’s historical account, while Stambhadri is a parallel Sanskritic temple name. The exact sequence of pronunciations is not documented well enough to assign each consonant change a date.",
+    "timeline": [
+      {
+        "era": "Temple tradition",
+        "name": "Stambhadri / Stamba Sikhari",
+        "note": "Sacred hill name linked to the Narasimha temple legend.",
+        "tag": "tradition"
+      },
+      {
+        "era": "Medieval & early modern usage",
+        "name": "Kambamettu / Khammammett",
+        "note": "Settlement name at the foot of the rock pillar, recorded in early administrative histories."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Khammam",
+        "note": "Shortened official town and district name."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Khammam District · History",
+        "url": "https://khammam.telangana.gov.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "srirangapatna",
+    "name": "Srirangapatna",
+    "state": "Karnataka",
+    "region": "south",
+    "lat": 12.414,
+    "lng": 76.704,
+    "kind": "language",
+    "summary": "Srirangapatna is the Kannada form of the island fortress capital of Mysore rendered Seringapatam in British colonial history.",
+    "why": "Seat of the Wodeyars, Hyder Ali, and Tipu Sultan, the Kaveri island town fell to British forces in the 1799 Battle of Seringapatam. Following independence, Karnataka administration restored the Kannada spelling Srirangapatna (named for the Ranganathaswamy Temple) without requiring a separate 2014 state renaming order.",
+    "phonetics": "Seringapatam is a British English rendering of Kannada Srirangapatna. The modern Roman form retains more of the local compound, but the source does not document each intermediate pronunciation.",
+    "timeline": [
+      {
+        "era": "Precolonial Mysore capital",
+        "name": "Srirangapatna",
+        "note": "Kannada name derived from the Ranganathaswamy Temple on the Kaveri island."
+      },
+      {
+        "era": "Colonial era (18th–20th c.)",
+        "name": "Seringapatam",
+        "note": "Anglicised spelling prominent in British treaties (1792), military dispatches (1799), and gazetteers."
+      },
+      {
+        "era": "Post-independence usage",
+        "name": "Srirangapatna",
+        "note": "Standard Kannada-aligned official spelling."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mandya District · History",
+        "url": "https://mandya.nic.in/en/history/"
+      }
+    ]
+  },
+  {
+    "id": "madikeri",
+    "name": "Madikeri",
+    "state": "Karnataka",
+    "region": "south",
+    "lat": 12.4209,
+    "lng": 75.7397,
+    "kind": "historical",
+    "summary": "Founded as Muddu Raja Keri, the Kodagu hill capital was known as Mercara during British rule before reverting to Madikeri.",
+    "why": "Named after Haleri ruler Mudduraja, who built a fort here in 1681, the town was briefly called Zafarabad when Tipu Sultan rebuilt the fort in granite, and then anglicised as Mercara after the British annexed Coorg in 1834. After Coorg merged into Mysore State in 1956, Madikeri became the standard official name.",
+    "phonetics": "Muddu Raja Keri is the founder-associated name recorded in the Kodagu history, and Mercara is its British English form. Zafarabad was a separate temporary designation; these changes were political and administrative as well as linguistic.",
+    "timeline": [
+      {
+        "era": "Late 17th century",
+        "name": "Muddu Raja Keri",
+        "note": "Early name after Haleri ruler Mudduraja, who founded the fort in 1681."
+      },
+      {
+        "era": "Late 18th century (Mysore rule)",
+        "name": "Zafarabad",
+        "note": "Temporary designation under Tipu Sultan when he rebuilt the fort in granite.",
+        "tag": "parallel"
+      },
+      {
+        "era": "1834–1956 (Coorg Province/State)",
+        "name": "Mercara",
+        "note": "Anglicised British administrative name for the capital of Coorg."
+      },
+      {
+        "era": "Post-1956 usage",
+        "name": "Madikeri",
+        "note": "Current official Kannada and Kodagu district headquarters name."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kodagu District · Madikeri Fort",
+        "url": "https://kodagu.nic.in/en/tourist-place/madikeri-fort/"
+      },
+      {
+        "label": "Kodagu District · About District",
+        "url": "https://kodagu.nic.in/en/about-district/"
+      }
+    ]
+  },
+  {
+    "id": "dharwad",
+    "name": "Dharwad",
+    "state": "Karnataka",
+    "region": "south",
+    "lat": 15.4583,
+    "lng": 75.0083,
+    "kind": "language",
+    "summary": "Dharwad is the Kannada form of the North Karnataka educational hub spelled Dharwar under British Bombay Presidency rule.",
+    "why": "Constituted as a British collectorate in 1830 under the Bombay Presidency, the town was recorded as Dharwar in colonial administration and geological literature ('Dharwar craton'). Following linguistic state reorganization in Karnataka, Dharwad became the standard official spelling, and in 1962 it joined Hubli in the Hubli-Dharwad Municipal Corporation.",
+    "phonetics": "Dharwar is the older English spelling and Dharwad the Kannada-based modern form. The last consonant differs in Roman writing; the district history does not establish a precise date or universal spoken shift.",
+    "timeline": [
+      {
+        "era": "Colonial era (from 1830)",
+        "name": "Dharwar",
+        "note": "Anglicised Bombay Presidency administrative spelling, still retained in geological terms."
+      },
+      {
+        "era": "Post-independence usage",
+        "name": "Dharwad",
+        "note": "Standard Kannada-aligned spelling used in Karnataka and the twin municipal corporation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Dharwad District · Profile",
+        "url": "https://dharwad.nic.in/en/history/"
+      }
+    ]
+  },
+  {
+    "id": "chitradurga",
+    "name": "Chitradurga",
+    "state": "Karnataka",
+    "region": "south",
+    "lat": 14.2266,
+    "lng": 76.4005,
+    "kind": "language",
+    "summary": "Chitradurga derives from Chitrakaladurga and replaced the colonial military spelling Chitaldroog.",
+    "why": "Famed for its granite hill fortress built under the Vijayanagara-era Nayakas and expanded by Hyder Ali and Tipu Sultan, the town was rendered Chitaldroog in British Mysore reports. Modern Karnataka uses Chitradurga, reflecting its Kannada-Sanskrit root Chitrakaladurga ('picturesque fort').",
+    "phonetics": "Chitaldroog is the colonial English rendering of Chitradurga. The modern form visibly preserves durga, the fort element, but the source does not prove a detailed sound-by-sound derivation.",
+    "timeline": [
+      {
+        "era": "Precolonial & Nayak usage",
+        "name": "Chitrakaladurga / Chitradurga",
+        "note": "Kannada-Sanskrit name meaning 'picturesque fort' for the seven-tiered stone fortress."
+      },
+      {
+        "era": "Colonial era",
+        "name": "Chitaldroog",
+        "note": "Anglicised British military and gazetteer spelling."
+      },
+      {
+        "era": "Post-independence usage",
+        "name": "Chitradurga",
+        "note": "Standard official English spelling in Karnataka."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Chitradurga District · History",
+        "url": "https://chitradurga.nic.in/en/history/"
+      }
+    ]
+  }
+]

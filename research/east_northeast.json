@@ -1,0 +1,934 @@
+[
+  {
+    "id": "bardhaman",
+    "name": "Bardhaman",
+    "state": "West Bengal",
+    "region": "east",
+    "lat": 23.2333,
+    "lng": 87.8667,
+    "kind": "language",
+    "summary": "Bardhaman follows the Bengali and Sanskritic name long written Burdwan in British English administration and railway usage.",
+    "why": "The earliest epigraphic reference to Vardhamana appears in a 6th-century CE copper-plate inscription from Mallasarul, while Jain tradition associates the name with the 24th Tirthankara, Vardhamana Mahavira. British administration adopted the anglicised spelling Burdwan, which still survives in legacy institutional names alongside the modern Bengali-aligned spelling Bardhaman.",
+    "phonetics": "Burdwan is the established colonial English spelling, while Bardhaman follows Bengali and Sanskritic writing more closely. Vardhamana is an older literary form; linking that word directly to Mahavira’s stay is a separate traditional claim.",
+    "timeline": [
+      {
+        "era": "6th century CE",
+        "name": "Vardhamana",
+        "note": "First epigraphic attestation appears in the Mallasarul copper-plate inscription as an administrative division (bhukti) in Rarh."
+      },
+      {
+        "era": "Colonial era",
+        "name": "Burdwan",
+        "note": "Anglicised administrative spelling widely used in East India Company, railway, and municipal records."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Bardhaman",
+        "note": "Standardized Bengali-aligned spelling used for the city and the Purba and Paschim Bardhaman districts; Burdwan persists in older institutions.",
+        "tag": "parallel"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Purba Bardhaman district · History",
+        "url": "https://purbabardhaman.nic.in/history/"
+      },
+      {
+        "label": "Paschim Bardhaman district · History",
+        "url": "https://paschimbardhaman.gov.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "cooch-behar",
+    "name": "Cooch Behar",
+    "state": "West Bengal",
+    "region": "east",
+    "lat": 26.3242,
+    "lng": 89.451,
+    "kind": "official",
+    "summary": "Cooch Behar is the official English form of a name also written Koch Bihar in Bengali and Rajbanshi. Ancient names for the wider Kamarupa region are not former names of the city.",
+    "why": "In ancient times the wider region formed part of Pragjyotisha and Kamarupa before the Koch dynasty established its kingdom in the 16th century. While Bengali and local usage writes Koch Bihar (from the Koch people and vihara, meaning abode or land), early European and Mughal accounts recorded numerous spelling variants until the princely state fixed the English spelling Cooch Behar in the late 19th century.",
+    "phonetics": "Koch Bihar reflects the Koch dynastic name and an Indian-language spelling of Bihar or Behar. Cooch Behar became the English standard; the variants coexist rather than recording a single sound change at a known date.",
+    "timeline": [
+      {
+        "era": "16th century onward",
+        "name": "Koch Bihar",
+        "note": "Name associated with the Koch dynasty established by Viswa Singha, pairing the dynasty's name with vihara ('abode')."
+      },
+      {
+        "era": "19th century onward",
+        "name": "Cooch Behar",
+        "note": "Princely-state English spelling standardized from earlier European variants; carried into West Bengal district administration after the 1949–50 merger."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cooch Behar district · Royal History",
+        "url": "https://coochbehar.gov.in/about-district/history/"
+      },
+      {
+        "label": "Wikipedia · Cooch Behar etymology",
+        "url": "https://en.wikipedia.org/wiki/Cooch_Behar"
+      }
+    ]
+  },
+  {
+    "id": "darjeeling",
+    "name": "Darjeeling",
+    "state": "West Bengal",
+    "region": "east",
+    "lat": 27.0375,
+    "lng": 88.2631,
+    "kind": "language",
+    "summary": "Darjeeling is an anglicised spelling of the Tibetan name Dorje-ling, associated with an earlier hilltop monastery.",
+    "why": "District historical records trace the name to the Tibetan words dorje ('thunderbolt' or ritual scepter) and ling ('place' or 'land'), linked to the Dorje-ling monastery that once stood on Observatory Hill. Following the 1835 cession of the hill tract from Sikkim to the East India Company, British administrators stabilized the English spelling as Darjeeling.",
+    "phonetics": "Darjeeling is an English rendering of the Tibetan place name Dorje-ling. The first vowel and middle syllable are represented differently in Roman letters; the form is associated with an earlier monastery and hilltop site.",
+    "timeline": [
+      {
+        "era": "Pre-1835 Sikkim rule",
+        "name": "Dorje-ling",
+        "note": "Tibetan name ('land of the thunderbolt') associated with the Buddhist monastery on Observatory Hill."
+      },
+      {
+        "era": "1835 onward",
+        "name": "Darjeeling",
+        "note": "Anglicised spelling adopted by the East India Company after the Raja of Sikkim ceded the hill tract as a sanatorium."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Darjeeling district · History",
+        "url": "https://darjeeling.gov.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "murshidabad",
+    "name": "Murshidabad",
+    "state": "West Bengal",
+    "region": "east",
+    "lat": 24.18,
+    "lng": 88.27,
+    "kind": "official",
+    "summary": "Formerly known as Maksudabad, the city was renamed Murshidabad in the early 18th century when Murshid Quli Khan made it Bengal's capital.",
+    "why": "Before becoming the seat of the Nawabs of Bengal, the settlement was recorded under the name Maksudabad (also spelled Makhsusabad or Muksudabad). When Murshid Quli Khan transferred the provincial diwani and capital there from Dhaka in the early 1700s, he renamed the city after himself as Murshidabad.",
+    "phonetics": "Maksudabad or Muksudabad and Murshidabad are distinct historical names, not successive pronunciations of a single word. The newer name honors Murshid Quli Khan and keeps the Persianate -abad town ending.",
+    "timeline": [
+      {
+        "era": "Early Mughal era",
+        "name": "Maksudabad / Muksudabad",
+        "note": "Earlier settlement and commercial center prior to the relocation of the Bengal provincial capital."
+      },
+      {
+        "era": "Early 18th century",
+        "name": "Murshidabad",
+        "note": "Renamed after Nawab Murshid Quli Khan upon shifting the seat of Bengal's administration from Dhaka."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Murshidabad district · History",
+        "url": "https://murshidabad.gov.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "serampore",
+    "name": "Serampore",
+    "state": "West Bengal",
+    "region": "east",
+    "lat": 22.75,
+    "lng": 88.34,
+    "kind": "official",
+    "summary": "Known locally as Srirampur, the river town was officially named Frederiknagore under Danish colonial rule (1755–1845) before becoming Serampore under British rule.",
+    "why": "In 1755 the Danish Asiatic Company received permission to build a trading factory on village lands around Sripur and named the colony Frederiknagore (Frederiksnagore) after the Danish king. When Denmark sold its Bengal settlement to the British in 1845, administration shifted to the anglicised name Serampore, while Bengali speakers continued using Srirampur.",
+    "phonetics": "Srirampur is the Bengali name; Serampore is the familiar English rendering. Frederiknagore was a Danish colonial designation, so the three forms reflect local pronunciation, foreign spelling, and political naming rather than one simple sound sequence.",
+    "timeline": [
+      {
+        "era": "Pre-colonial & local usage",
+        "name": "Sripur / Srirampur",
+        "note": "Local Bengali village and settlement names preceding and continuing alongside European rule."
+      },
+      {
+        "era": "1755–1845",
+        "name": "Frederiknagore",
+        "note": "Official name of the Danish trading colony established by permission of the Mughal governor and named for the Danish monarch."
+      },
+      {
+        "era": "1845 onward",
+        "name": "Serampore / Srirampur",
+        "note": "After Denmark sold the colony to Britain in 1845, Serampore became the official English spelling while Srirampur stayed in Bengali use.",
+        "tag": "parallel"
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Museum of Denmark · History of Serampore",
+        "url": "https://en.natmus.dk/historical-knowledge/historical-knowledge-the-world/asia/india/the-history-of-serampore/"
+      },
+      {
+        "label": "Hooghly district · History",
+        "url": "https://hooghly.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "bhubaneswar",
+    "name": "Bhubaneswar",
+    "state": "Odisha",
+    "region": "east",
+    "lat": 20.27,
+    "lng": 85.84,
+    "kind": "historical",
+    "summary": "Bhubaneswar is associated with the longer Shaiva title Tribhubaneswar. Ekamra Kshetra names its old sacred temple area rather than a former municipal name of the modern capital.",
+    "why": "Puranic texts such as the Ekamra Purana refer to the old temple town as Ekamra Kshetra ('single mango tree sacred zone'). With the rise of major Shaiva shrines centered on the Lingaraj temple, the site became associated with Tribhubaneswar ('Lord of the Three Worlds'), which contracted in everyday and modern administrative usage to Bhubaneswar.",
+    "phonetics": "Bhubaneswar is related to the longer Shaiva title Tribhubaneswar, but a precise dated phonetic contraction is not documented by the cited history. Ekamra Kshetra remains a sacred name for the old temple precinct, not an earlier municipal name for the whole modern capital.",
+    "timeline": [
+      {
+        "era": "Puranic & sacred geography",
+        "name": "Ekamra Kshetra",
+        "note": "Sacred name recorded in texts like the Ekamra Purana, tied to a single mango tree (eka-amra); still used for the historic temple zone.",
+        "tag": "tradition"
+      },
+      {
+        "era": "Medieval Shaiva era",
+        "name": "Tribhubaneswar",
+        "note": "Name ('Lord of the Three Worlds') linked to the presiding Shaiva deity of the temple city."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Bhubaneswar",
+        "note": "Contracted official name of the modern city and capital of Odisha."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Khordha district · History",
+        "url": "https://khordha.odisha.gov.in/en/about-district/history"
+      }
+    ]
+  },
+  {
+    "id": "puri",
+    "name": "Puri",
+    "state": "Odisha",
+    "region": "east",
+    "lat": 19.8076,
+    "lng": 85.8253,
+    "kind": "historical",
+    "summary": "Long titled Purushottama Kshetra and Srikshetra in inscriptions and texts, the coastal shrine city was contracted to Puri and early colonial Pooree.",
+    "why": "Epigraphic grants such as the 12th–13th century Eastern Ganga copper plates and Sanskrit dramas like Anargharaghava Natakam refer to the sacred city as Purushottama or Purushottama Kshetra after Lord Jagannath. Early European and British records spelled the shortened form Pooree before modern English standardized Puri, while Srikshetra remains in parallel religious use.",
+    "phonetics": "Pooree was an older English attempt to write the Odia name Puri. Purushottama Kshetra and Srikshetra are religious epithets that continue in use, rather than extinct sounds that mechanically became Puri.",
+    "timeline": [
+      {
+        "era": "9th–13th century CE",
+        "name": "Purushottama Kshetra / Srikshetra",
+        "note": "Recorded in Sanskrit literature and Eastern Ganga copper-plate grants as the sacred realm of Purushottama Jagannath; Srikshetra remains in parallel cultural use.",
+        "tag": "parallel"
+      },
+      {
+        "era": "Early colonial records",
+        "name": "Pooree",
+        "note": "Early English phonetic spelling found in British administrative and travel accounts."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Puri",
+        "note": "Shortened official name in continuing administrative use."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Puri district · History",
+        "url": "https://puri.odisha.gov.in/en/about-district/history"
+      }
+    ]
+  },
+  {
+    "id": "balasore",
+    "name": "Balasore",
+    "state": "Odisha",
+    "region": "east",
+    "lat": 21.4969,
+    "lng": 86.9225,
+    "kind": "language",
+    "summary": "Balasore is an English form used alongside Odia-oriented Baleshwar. An older Baneshwar temple association is traditional, not a documented city rename.",
+    "why": "District accounts preserve a traditional Baneshwar temple association with the Odia name Baleshwar. Balasore is the English form that became common in maritime and colonial records; both forms remain visible today.",
+    "phonetics": "Balasore and Baleshwar are parallel English and Odia-oriented forms of the port name. The temple-linked Baneshwar explanation is traditional and should not be treated as a proven stage between them.",
+    "timeline": [
+      {
+        "era": "Mughal & Odia usage",
+        "name": "Baleshwar",
+        "note": "Form recorded in the district history as evolving during Mughal rule and remaining standard in Odia."
+      },
+      {
+        "era": "Colonial & modern parallel",
+        "name": "Balasore / Baleshwar",
+        "note": "Anglicised port and district spelling Balasore coexists with Baleshwar on official Odisha portals.",
+        "tag": "parallel"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Baleshwar district · History",
+        "url": "https://baleshwar.odisha.gov.in/en/about-district/history"
+      }
+    ]
+  },
+  {
+    "id": "patna",
+    "name": "Patna",
+    "state": "Bihar",
+    "region": "east",
+    "lat": 25.5939,
+    "lng": 85.1375,
+    "kind": "historical",
+    "summary": "Growing from the Magadhan fort-village Pataligram into imperial Pataliputra, the city was later styled Azimabad in Mughal times before Patna became standard.",
+    "why": "Beginning around the 6th century BCE as Pataligram, the settlement became the Mauryan and Gupta imperial capital Pataliputra (also called Kusumpur and recorded by Greek envoys as Palibothra). Under Mughal governor Prince Azim-us-Shan in the early 18th century the city was named Azimabad, while the name Patna (often linked to Patalipattan, 'port town') became the modern city name.",
+    "phonetics": "Pataligram and Pataliputra refer to ancient settlement and imperial capital phases in the same Ganga region; Patna is the modern city name. Azimabad was a separate Mughal-era designation, not a changed pronunciation of Pataliputra.",
+    "timeline": [
+      {
+        "era": "c. 6th century BCE",
+        "name": "Pataligram",
+        "note": "Fortified village on the Ganga where Ajatashatru built a stronghold against the Licchavis."
+      },
+      {
+        "era": "Classical Magadha & Maurya era",
+        "name": "Pataliputra / Kusumpur",
+        "note": "Imperial capital of the Nandas, Mauryas, and Guptas; rendered Palibothra in Greek accounts."
+      },
+      {
+        "era": "Early 18th century",
+        "name": "Azimabad",
+        "note": "Mughal-era name honoring Aurangzeb's grandson Prince Azim-us-Shan."
+      },
+      {
+        "era": "Modern era",
+        "name": "Patna",
+        "note": "Current name of Bihar's capital, linked in district accounts to Patalipattan."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Patna district · History",
+        "url": "https://patna.nic.in/history/"
+      },
+      {
+        "label": "ASI Patna Circle · Monuments",
+        "url": "https://www.asipatnacircle.gov.in/"
+      }
+    ]
+  },
+  {
+    "id": "munger",
+    "name": "Munger",
+    "state": "Bihar",
+    "region": "east",
+    "lat": 25.381,
+    "lng": 86.465,
+    "kind": "language",
+    "summary": "Identified with ancient Modagiri and Mudgagiri, the Ganga town was written Monghyr under British rule before Munger became standard.",
+    "why": "District records trace Munger to Mod-Giri (Modagiri) in the Mahabharata and Mudgagiri in Pala-period inscriptions such as Devapala's copperplate, with local etymologies invoking sage Mudgala or Munigriha. Colonial administration used the anglicised spelling Monghyr, which post-independence usage replaced with Munger.",
+    "phonetics": "Monghyr is the British English spelling of the Ganga town now written Munger. Ancient Modagiri or Mudgagiri associations appear in regional histories, but the intervening sound changes are not fully documented.",
+    "timeline": [
+      {
+        "era": "Epic & Pala era",
+        "name": "Modagiri / Mudgagiri",
+        "note": "Attested in the Mahabharata and the Pala copperplate inscription of Devapala; linked in tradition to sage Mudgala.",
+        "tag": "tradition"
+      },
+      {
+        "era": "Colonial era",
+        "name": "Monghyr",
+        "note": "Standard British administrative and railway spelling."
+      },
+      {
+        "era": "Post-independence",
+        "name": "Munger",
+        "note": "Phonetic spelling adopted in official Bihar administration."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Munger district · History",
+        "url": "https://munger.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "bihar-sharif",
+    "name": "Bihar Sharif",
+    "state": "Bihar",
+    "region": "east",
+    "lat": 25.197,
+    "lng": 85.518,
+    "kind": "historical",
+    "summary": "Built on the site of the Pala monastic university Odantapuri, the town became known as Bihar (from vihara, 'monastery') and gained the honorific Sharif in medieval times.",
+    "why": "Odantapuri was a major Pala-era Buddhist monastic center associated with this area. Bihar is commonly linked to vihara, a monastery, and Sharif is a later Persian-Arabic honorific; the monastery and later town should not be treated as having identical boundaries.",
+    "phonetics": "Bihar is often linked to vihara, a Buddhist monastic residence, while Sharif is a later honorific in Indo-Persian usage. Odantapuri was a major monastery associated with this area; its exact relationship to the later town should be kept distinct.",
+    "timeline": [
+      {
+        "era": "8th century CE",
+        "name": "Odantapuri",
+        "note": "Great Buddhist monastic university (mahavihara) founded under Pala ruler Gopala I."
+      },
+      {
+        "era": "Medieval transition",
+        "name": "Vihara / Bihar",
+        "note": "Sanskrit 'vihara' ('monastery') passed into vernacular 'Bihar', later lending its name to the entire province."
+      },
+      {
+        "era": "Late medieval onward",
+        "name": "Bihar Sharif",
+        "note": "Honorific 'Sharif' added for its Sufi and administrative prominence; today headquarters of Nalanda district."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nalanda district · History",
+        "url": "https://nalanda.nic.in/en/history/"
+      },
+      {
+        "label": "Wikipedia · Bihar Sharif",
+        "url": "https://en.wikipedia.org/wiki/Bihar_Sharif"
+      }
+    ]
+  },
+  {
+    "id": "rajgir",
+    "name": "Rajgir",
+    "state": "Bihar",
+    "region": "east",
+    "lat": 25.03,
+    "lng": 85.42,
+    "kind": "historical",
+    "summary": "Known in epic and early Buddhist literature as Girivraja and Rajagriha, the ancient Magadhan hill-capital contracted into modern Rajgir.",
+    "why": "Girivraja and Rajagriha appear in early accounts of the ancient Magadhan hill capital. Rajagaha is a Prakrit form, and Rajgir is the modern name; the exact transition is not captured by a single dated renaming record.",
+    "phonetics": "Rajagriha, Rajagaha, and Rajgir are Sanskritic, Prakrit, and modern forms associated with the ancient hill capital. Girivraja is another classical name for the surrounding fortified valley rather than a simple intermediate sound.",
+    "timeline": [
+      {
+        "era": "Epic & early textual tradition",
+        "name": "Girivraja",
+        "note": "Descriptive name ('hill-enclosure') used in the Mahabharata and early Pali Buddhist sources.",
+        "tag": "tradition"
+      },
+      {
+        "era": "c. 6th–5th century BCE",
+        "name": "Rajagriha / Rajagaha",
+        "note": "Capital of ancient Magadha under Haryanka rulers Bimbisara and Ajatashatru prior to the shift to Pataliputra."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Rajgir",
+        "note": "Contracted modern town name in Nalanda district."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASI Patna Circle · Rajgir heritage brochure",
+        "url": "https://www.asipatnacircle.gov.in/public/assets/assets_web/images/rajgir.pdf"
+      },
+      {
+        "label": "Nalanda district · History",
+        "url": "https://nalanda.nic.in/en/history/"
+      }
+    ]
+  },
+  {
+    "id": "jamshedpur",
+    "name": "Jamshedpur",
+    "state": "Jharkhand",
+    "region": "east",
+    "lat": 22.7925,
+    "lng": 86.1842,
+    "kind": "official",
+    "summary": "Founded around the village of Sakchi, India's first planned steel city was officially renamed Jamshedpur in 1919 in honor of Jamsetji Tata.",
+    "why": "Tata Iron and Steel Company chose the Singhbhum village of Sakchi near Kalimati railway station for its plant in the early 1900s. On January 2, 1919, Viceroy Lord Chelmsford visited the industrial town and officially renamed Sakchi to Jamshedpur (and Kalimati station to Tatanagar) to honor founder Jamsetji Nusserwanji Tata.",
+    "phonetics": "Sakchi was the village around which the planned steel town grew. Jamshedpur is a new commemorative name, not a phonetic evolution; Tatanagar names the railway station and Sakchi remains a neighborhood.",
+    "timeline": [
+      {
+        "era": "Pre-1919 settlement",
+        "name": "Sakchi",
+        "note": "Original village selected for the Tata steel works; nearby railhead was Kalimati."
+      },
+      {
+        "era": "1919",
+        "name": "Jamshedpur",
+        "note": "Officially renamed on January 2, 1919 by Viceroy Lord Chelmsford after Jamsetji Tata; Kalimati station became Tatanagar."
+      }
+    ],
+    "sources": [
+      {
+        "label": "East Singhbhum district · About",
+        "url": "https://jamshedpur.nic.in/about-district/"
+      }
+    ]
+  },
+  {
+    "id": "medininagar",
+    "name": "Medininagar",
+    "state": "Jharkhand",
+    "region": "east",
+    "lat": 24.03,
+    "lng": 84.07,
+    "kind": "official",
+    "summary": "Established in 1861 as Daltonganj under British rule, the Palamu headquarters was officially renamed Medininagar in 2004 after Chero ruler Raja Medini Ray.",
+    "why": "British administration founded the town in 1861 and named it Daltonganj after Colonel Edward Tuite Dalton, Commissioner of Chota Nagpur. In 2004, Jharkhand officially renamed the city Medininagar to honor 17th-century Chero king Medini Ray, though the railway station and older references long retained Daltonganj.",
+    "phonetics": "Daltonganj combined a British surname with the South Asian -ganj market suffix. Medininagar honors Chero ruler Medini Ray and uses -nagar for town; the two are replacements, while the old name persisted at the railway station.",
+    "timeline": [
+      {
+        "era": "1861–2004",
+        "name": "Daltonganj",
+        "note": "Founded under British rule and named after Chota Nagpur Commissioner Col. Edward Tuite Dalton."
+      },
+      {
+        "era": "2004",
+        "name": "Medininagar",
+        "note": "Officially renamed by the Jharkhand government after 17th-century Chero ruler Raja Medini Ray; Daltonganj persisted in railway usage.",
+        "tag": "parallel"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Palamu district · History",
+        "url": "https://palamu.nic.in/history/"
+      },
+      {
+        "label": "Census of India · Palamu DCHB",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/558/download/1880/DH_2011_2013_PART_A_DCHB_PALAMU.pdf"
+      },
+      {
+        "label": "Lok Sabha · Medininagar name change (2015 answer)",
+        "url": "https://eparlib.sansad.in/bitstream/123456789/668727/1/22729.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ranchi",
+    "name": "Ranchi",
+    "state": "Jharkhand",
+    "region": "east",
+    "lat": 23.36,
+    "lng": 85.33,
+    "kind": "historical",
+    "summary": "When British administration shifted from Lohardaga in 1842, the headquarters stood at Kishunpur before expanding under the name of nearby Ranchi.",
+    "why": "After the creation of the South-West Frontier Agency, the Principal Assistant moved from Lohardaga in 1842 to a settlement known as Kishunpur. As the colonial station grew, it took the name Ranchi from the adjacent village (linked in local accounts to an older Munda/Oraon locality name), while Kishunpur survives as an inner-city revenue ward.",
+    "phonetics": "Kishunpur and Ranchi were related but initially distinct settlement names in the expanding colonial station. The city eventually adopted Ranchi from a nearby village; the exact older local derivation remains uncertain.",
+    "timeline": [
+      {
+        "era": "1842",
+        "name": "Kishunpur",
+        "note": "Settlement to which British agency headquarters moved from Lohardaga; still preserved as a local revenue mauja."
+      },
+      {
+        "era": "Mid-19th century onward",
+        "name": "Ranchi",
+        "note": "City and district headquarters name adopted from the neighboring village as the urban center expanded."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ranchi district · History",
+        "url": "https://ranchi.nic.in/history/"
+      },
+      {
+        "label": "Lohardaga district · History",
+        "url": "https://lohardaga.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "sivasagar",
+    "name": "Sivasagar",
+    "state": "Assam",
+    "region": "northeast",
+    "lat": 26.9889,
+    "lng": 94.639,
+    "kind": "historical",
+    "summary": "Sibsagar is the older English spelling of the Assamese town now written Sivasagar. Rangpur was an associated Ahom-era capital area rather than an earlier name for the town.",
+    "why": "Official district history records Rangpur as the Ahom royal capital from 1699 to 1788, while the immediate town site was earlier called Kalansupar after Kalansu Gohain. After Queen Ambika excavated the vast Sivasagar tank in the 1730s, the settlement became known as Sibsagar under British rule and later standardized to Sivasagar.",
+    "phonetics": "Sibsagar is a colonial English rendering influenced by Assamese pronunciation, while Sivasagar follows a Sanskritic Roman spelling of the same name. Rangpur was a nearby Ahom capital and should not be represented as an earlier spelling of Sivasagar.",
+    "timeline": [
+      {
+        "era": "Colonial era",
+        "name": "Sibsagar",
+        "note": "British spelling reflecting Assamese 'b' pronunciation of the town named after the Sivasagar tank."
+      },
+      {
+        "era": "Modern official usage",
+        "name": "Sivasagar",
+        "note": "Current official district and town spelling."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sivasagar district · History",
+        "url": "https://sivasagar.assam.gov.in/about-us/history-sivasagar"
+      }
+    ]
+  },
+  {
+    "id": "nagaon",
+    "name": "Nagaon",
+    "state": "Assam",
+    "region": "northeast",
+    "lat": 26.3504,
+    "lng": 92.6796,
+    "kind": "language",
+    "summary": "Earlier known as Khagorijan, the town acquired the Assamese name Nagaon ('new village'), written Nowgong under British administration.",
+    "why": "District history notes that the settlement on the Kolong River was earlier known as Khagorijan (from khagari reeds and jan stream). Following Ahom-era resettlement into newly organized villages, it became Nagaon ('new village'), which British officials anglicised as Nowgong after carving out the district in 1832 before modern usage returned to Nagaon.",
+    "phonetics": "Nowgong is an older English transcription of Assamese Nagaon, often understood as new village. Khagorijan is recorded as an earlier local settlement name, but the English and Assamese forms coexisted rather than changing every speaker’s pronunciation at once.",
+    "timeline": [
+      {
+        "era": "Early usage",
+        "name": "Khagorijan",
+        "note": "Earlier Assamese name recorded in district history, referring to reed-lined water channels."
+      },
+      {
+        "era": "1832 onward (colonial)",
+        "name": "Nowgong",
+        "note": "Anglicised district and headquarters spelling adopted after British district creation in 1832."
+      },
+      {
+        "era": "Modern official usage",
+        "name": "Nagaon",
+        "note": "Assamese-grounded official spelling meaning 'new village'."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nagaon district · History",
+        "url": "https://nagaon.assam.gov.in/about-us/history"
+      }
+    ]
+  },
+  {
+    "id": "tezpur",
+    "name": "Tezpur",
+    "state": "Assam",
+    "region": "northeast",
+    "lat": 26.6283,
+    "lng": 92.7997,
+    "kind": "historical",
+    "summary": "Tezpur is associated in tradition with the Sanskrit name Sonitpur, both linked to a word for blood. Their relationship is a translation across languages, not a simple sound change.",
+    "why": "District history connects Sonitpur and Tezpur to the Puranic Banasura story and to Sanskrit and Assamese words for blood. Haruppeswara was a historical center associated with the wider area, but is not established as an earlier name of the present town.",
+    "phonetics": "Tezpur and Sonitpur are Assamese and Sanskritic names linked through the word for blood in local tradition. Haruppeswara was an earlier center associated with the wider area, not a demonstrated former municipal name of Tezpur.",
+    "timeline": [
+      {
+        "era": "Puranic tradition",
+        "name": "Sonitpur",
+        "note": "Sanskrit name ('city of blood') linked in the Kalika and Bhagavata Puranas to Banasura's capital; now used as the district name.",
+        "tag": "tradition"
+      },
+      {
+        "era": "1835 onward",
+        "name": "Tezpur",
+        "note": "Assamese equivalent of Sonitpur ('tez' + 'pur') established as British Darrang headquarters and modern town name."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sonitpur district · History",
+        "url": "https://sonitpur.assam.gov.in/about-us/history"
+      }
+    ]
+  },
+  {
+    "id": "sohra",
+    "name": "Sohra",
+    "state": "Meghalaya",
+    "region": "northeast",
+    "lat": 25.284,
+    "lng": 91.721,
+    "kind": "official",
+    "summary": "Meghalaya officially restored the indigenous Khasi name Sohra in 2007, replacing the colonial hybrid Cherrapunji / Cherrapunjee.",
+    "why": "Khasi usage retained Sohra while colonial records used Cherra, Cherrapunji, and Cherrapunjee. Accounts differ on the exact linguistic route between these forms; Meghalaya adopted Sohra officially in 2007.",
+    "phonetics": "Sohra is the Khasi name of the hill settlement, while Cherrapunji and Cherrapunjee are colonial English forms. The exact steps that produced Cherra and the -punji ending are not established by the district source, though both forms remained widely used.",
+    "timeline": [
+      {
+        "era": "Indigenous Khasi usage",
+        "name": "Sohra",
+        "note": "Traditional capital of the Khasi polity Ka Hima Sohra."
+      },
+      {
+        "era": "19th century–2007",
+        "name": "Cherra / Cherrapunji / Cherrapunjee",
+        "note": "British misrendering of Sohra combined with the Bengali suffix '-punji' ('village cluster')."
+      },
+      {
+        "era": "2007",
+        "name": "Sohra",
+        "note": "Meghalaya approved officially reverting the town's name to Sohra; Cherrapunji persists informally.",
+        "tag": "parallel"
+      }
+    ],
+    "sources": [
+      {
+        "label": "East Khasi Hills district · About",
+        "url": "https://eastkhasihills.gov.in/about-district/"
+      },
+      {
+        "label": "Hindustan Times · Sohra name decision, 2007",
+        "url": "https://www.hindustantimes.com/india/cherrapunjee-gets-new-name-sohra/story-au2KwKygLAgm0JzgSFbf3N.html"
+      }
+    ]
+  },
+  {
+    "id": "udaipur-tripura",
+    "name": "Udaipur",
+    "state": "Tripura",
+    "region": "northeast",
+    "lat": 23.5389,
+    "lng": 91.4917,
+    "kind": "official",
+    "summary": "Tripura's historic Gomati-bank town was originally called Rangamati before Uday Manikya renamed the capital Udaipur in 1567.",
+    "why": "Official Gomati district history records that Rangamati served as an ancient regional capital before Tripura's rulers established their seat there. In 1567 army commander Gopi Prasad seized the throne as Uday Manikya and officially changed the capital's name from Rangamati to Udaipur after himself, a status it held until the 1760 move to Old Agartala.",
+    "phonetics": "Rangamati was the earlier name of Tripura’s historic capital; Udaipur is the later royal name. The modern Roman form follows regional pronunciation but is a deliberate replacement rather than a gradual sound shift.",
+    "timeline": [
+      {
+        "era": "Pre-1567",
+        "name": "Rangamati",
+        "note": "Earlier capital name recorded in Gomati district history prior to Uday Manikya's reign."
+      },
+      {
+        "era": "1567–1760",
+        "name": "Udaipur",
+        "note": "Renamed by King Uday Manikya in 1567; remained the royal capital until Maharaja Krishna Manikya moved to Old Agartala in 1760."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gomati district · History",
+        "url": "https://gomati.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "imphal",
+    "name": "Imphal",
+    "state": "Manipur",
+    "region": "northeast",
+    "lat": 24.8074,
+    "lng": 93.9384,
+    "kind": "historical",
+    "summary": "Imphal has a Meitei-associated form Yumphal. Kangla is the historic citadel within the city, not an earlier name for the entire settlement.",
+    "why": "For centuries the political and sacred core of the Manipur kingdom was Kangla ('prominent dry land'), the fortified capital of Meitei kings until the Anglo-Manipur War of 1891. The broader city name Imphal stems from the Meitei words yum ('house', spelt im in Old Manipuri) and phal ('plenty' or 'beautiful'), with the variant pronunciation Yumphal still occasionally heard.",
+    "phonetics": "Yumphal and Imphal are forms associated with the Meitei capital; their exact historical relationship remains debated. Kangla is the central citadel, not an earlier name of the entire city.",
+    "timeline": [
+      {
+        "era": "Meitei linguistic usage",
+        "name": "Yumphal / Imphal",
+        "note": "Derived from Meitei 'yum/im' ('house') and 'phal' ('plenty'); Yumphal survives as an occasional spoken variant.",
+        "tag": "parallel"
+      },
+      {
+        "era": "Modern usage",
+        "name": "Imphal",
+        "note": "Official capital of Manipur across Imphal West and Imphal East districts."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Imphal West district · History",
+        "url": "https://imphalwest.nic.in/history/"
+      },
+      {
+        "label": "Imphal West district · About",
+        "url": "https://imphalwest.nic.in/about-district/"
+      },
+      {
+        "label": "Wikipedia · Imphal etymology",
+        "url": "https://en.wikipedia.org/wiki/Imphal"
+      }
+    ]
+  },
+  {
+    "id": "kohima",
+    "name": "Kohima",
+    "state": "Nagaland",
+    "region": "northeast",
+    "lat": 25.67,
+    "lng": 94.1,
+    "kind": "language",
+    "summary": "Kohima is the colonial English form associated with Kewhira, the Angami village around which the later administrative town developed. The names remain in parallel local use.",
+    "why": "Official district history identifies Kewhira as the indigenous name of Kohima Village. British administration used Kohima for the growing headquarters; the village and modern town should not be treated as perfectly identical historical footprints.",
+    "phonetics": "Kewhira is the Angami name associated with the original settlement, while Kohima became the colonial and official English form. The exact steps of European transcription are uncertain; the local name remains in use.",
+    "timeline": [
+      {
+        "era": "Indigenous Angami usage",
+        "name": "Kewhira",
+        "note": "Original Tenyidie name of the historic settlement (Kohima Village / Bara Basti), still used by locals.",
+        "tag": "parallel"
+      },
+      {
+        "era": "1878–79 onward",
+        "name": "Kohima",
+        "note": "British misrendering of Kewhira adopted upon moving the Naga Hills headquarters; state capital of Nagaland since 1963."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kohima district · History",
+        "url": "https://kohima.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "chumoukedima",
+    "name": "Chümoukedima",
+    "state": "Nagaland",
+    "region": "northeast",
+    "lat": 25.8064,
+    "lng": 93.7786,
+    "kind": "language",
+    "summary": "Designated the first British Naga Hills headquarters in 1866 under the colonial distortion Samaguting (and wartime Nechu Guard), the town uses its indigenous name Chümoukedima.",
+    "why": "Official district history records that Chümoukedima served as the first headquarters of the Naga Hills District from 1866 to 1875 under the British rendering Samaguting, and was also called Nechu Guard during World War II. Later spelling restoration re-established the indigenous Angami form Chümoukedima, while Samaguting survives in local institutional names.",
+    "phonetics": "Chümoukedima is the indigenous name, while Samaguting was a British-era rendering and Nechu Guard a later wartime designation. These were parallel or administrative usages; no source establishes a precise sound-by-sound derivation.",
+    "timeline": [
+      {
+        "era": "Indigenous Angami usage",
+        "name": "Chümoukedima",
+        "note": "Traditional Angami settlement name."
+      },
+      {
+        "era": "1866–1875 & WWII",
+        "name": "Samaguting / Nechu Guard",
+        "note": "Colonial mispronunciation used when it served as the first Naga Hills headquarters (1866–75), alongside wartime name Nechu Guard."
+      },
+      {
+        "era": "Modern official usage",
+        "name": "Chümoukedima",
+        "note": "Restored Tenyidie spelling adopted for the town and Chümoukedima district."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Chümoukedima district · History",
+        "url": "https://chumoukedima.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "pasighat",
+    "name": "Pasighat",
+    "state": "Arunachal Pradesh",
+    "region": "northeast",
+    "lat": 28.07,
+    "lng": 95.33,
+    "kind": "historical",
+    "summary": "Arunachal Pradesh's oldest town, founded in 1911 as a Siang River gateway, took the name Pasighat after the Pasi Adi community on a site known locally as Paklek.",
+    "why": "Before the British established an administrative outpost in 1911 to regulate hill-plains trade, the site was known to Adi speakers as Paklek (or Paglek, linked to kopak, 'banana'). The colonial town was named Pasighat—combining the name of the local Pasi sub-tribe of the Adi people with the Assamese/Hindi word ghat ('river landing').",
+    "phonetics": "Paklek or Paglek is cited as an earlier local site name; Pasighat combines the Pasi community name with the widely used ghat term for a river landing. This reflects naming of a colonial outpost rather than a documented gradual pronunciation shift.",
+    "timeline": [
+      {
+        "era": "Pre-1911 Adi usage",
+        "name": "Paklek / Paglek",
+        "note": "Local Adi name for the site ('banana garden') prior to colonial town founding."
+      },
+      {
+        "era": "1911 onward",
+        "name": "Pasighat",
+        "note": "Established in 1911 as Arunachal's oldest town, named after the Pasi Adi sub-tribe and Siang river ghat."
+      }
+    ],
+    "sources": [
+      {
+        "label": "East Siang district · About",
+        "url": "https://eastsiang.nic.in/about-district/"
+      },
+      {
+        "label": "East Siang district · History",
+        "url": "https://eastsiang.nic.in/history/"
+      }
+    ]
+  },
+  {
+    "id": "aizawl",
+    "name": "Aizawl",
+    "state": "Mizoram",
+    "region": "northeast",
+    "lat": 23.733,
+    "lng": 92.718,
+    "kind": "language",
+    "summary": "Derived from Mizo ai ('wild cardamom') and zawl ('flat land'), the city was long written Aijal in British Lushai Hills records before Mizo spelling Aizawl became standard.",
+    "why": "Mizo chiefs settled the ridge known as Aizawl ('field of wild cardamom') in the early 19th century. When the British established a fortified post there in 1890, they named it Fort Aijal and used Aijal in colonial administration; modern Mizoram restored the Mizo orthography Aizawl, though Aijal remains in legacy institution names like the Aijal Club.",
+    "phonetics": "Aijal is the older British spelling and Aizawl follows standard Mizo Roman orthography. The letters aw represent a local vowel differently from English al; the exact earlier fort designation should not be treated as a separate city-wide rename.",
+    "timeline": [
+      {
+        "era": "Early 19th century",
+        "name": "Aizawl",
+        "note": "Mizo name ('field of wild cardamom') for the ridge settled under chiefs such as Lalsavunga."
+      },
+      {
+        "era": "1890 onward (colonial)",
+        "name": "Fort Aijal / Aijal",
+        "note": "British stockade and colonial Lushai Hills headquarters spelling; survives in institutions like the Aijal Club.",
+        "tag": "parallel"
+      },
+      {
+        "era": "Modern usage",
+        "name": "Aizawl",
+        "note": "Standard Mizo spelling used for the state capital of Mizoram."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lunglei district · History (Aizawl & Lushai Hills)",
+        "url": "https://lunglei.nic.in/history/"
+      },
+      {
+        "label": "Mizoram Tourism · Profile",
+        "url": "https://mizoramtourism.com/about-us"
+      },
+      {
+        "label": "Wikipedia · Aizawl",
+        "url": "https://en.wikipedia.org/wiki/Aizawl"
+      }
+    ]
+  },
+  {
+    "id": "gyalshing",
+    "name": "Gyalshing",
+    "state": "Sikkim",
+    "region": "northeast",
+    "lat": 27.2901,
+    "lng": 88.2566,
+    "kind": "language",
+    "summary": "Gyalshing ('king's garden', linked to the royal grounds of nearby Rabdentse) has coexisted in official and popular maps with the phonetic variant Geyzing.",
+    "why": "The town appears as Gyalshing and Geyzing in government and travel records. Gyalshing is used by the present district administration, but the available sources do not document a dated legal replacement of the other spelling.",
+    "phonetics": "Gyalshing and Geyzing are coexisting Roman spellings associated with the same Sikkim town. Their relationship involves Tibetan-derived and Nepali pronunciation traditions; the district does not document a dated official replacement from one to the other.",
+    "timeline": [
+      {
+        "era": "Chogyal era",
+        "name": "Gyalshing",
+        "note": "Name meaning 'king's garden', associated with the grounds of nearby Rabdentse palace and Pemayangtse's market."
+      },
+      {
+        "era": "20th-century maps & signage",
+        "name": "Geyzing",
+        "note": "Phonetic English spelling widely used in administrative, postal, and travel records alongside Gyalshing.",
+        "tag": "parallel"
+      },
+      {
+        "era": "Modern district usage",
+        "name": "Gyalshing",
+        "note": "Official name of the town and Gyalshing (formerly West Sikkim) district."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gyalshing district · History",
+        "url": "https://gyalshing.nic.in/history/"
+      },
+      {
+        "label": "Gyalshing district · Primary Attraction (Geyzing)",
+        "url": "https://gyalshing.nic.in/primary-attraction/"
+      },
+      {
+        "label": "Wikipedia · Gyalshing",
+        "url": "https://en.wikipedia.org/wiki/Gyalshing"
+      }
+    ]
+  }
+]

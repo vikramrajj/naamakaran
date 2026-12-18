@@ -1,0 +1,21 @@
+[
+  {
+    "id": "sri-vijaya-puram",
+    "name": "Sri Vijaya Puram",
+    "state": "Andaman and Nicobar Islands",
+    "region": "east",
+    "lat": 11.6234,
+    "lng": 92.7265,
+    "kind": "official",
+    "summary": "The capital of the Andaman and Nicobar Islands was called Port Blair in official English usage until the government adopted Sri Vijaya Puram in 2024.",
+    "why": "The Union government described the change as a move away from a colonial name and as a tribute to the islands' role in India's freedom struggle. It was a deliberate political renaming rather than a slow shift in local pronunciation.",
+    "phonetics": "Port Blair and Sri Vijaya Puram are different names, not successive pronunciations of one word. The new name uses Indic elements: sri as an honorific, vijaya for victory, and puram for town or settlement.",
+    "timeline": [
+      {"era": "Colonial and postcolonial usage", "name": "Port Blair", "note": "The English administrative name of the island capital."},
+      {"era": "2024", "name": "Sri Vijaya Puram", "note": "The Union government announced the new name in September 2024."}
+    ],
+    "sources": [
+      {"label": "Government of India · Ministry of Home Affairs, 2024", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2054647&lang=2&reg=48"}
+    ]
+  }
+]

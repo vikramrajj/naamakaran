@@ -1,0 +1,83 @@
+[
+  {
+    "id": "shimla",
+    "name": "Shimla",
+    "state": "Himachal Pradesh",
+    "region": "north",
+    "lat": 31.1048,
+    "lng": 77.1734,
+    "kind": "language",
+    "summary": "The hill town was widely written Simla in British records and is now written Shimla. Stories about an older Shyamala or Shyamalaya origin differ, so neither is presented as a confirmed former municipal name.",
+    "why": "Simla became the familiar English spelling during the colonial period, when the town served as British India's summer capital from 1864. Shimla reflects the modern Indian spelling; district histories and later accounts offer different explanations of the name's origin.",
+    "phonetics": "Simla and Shimla are closely related written renderings of the hill town's name. The added 'h' in modern English spelling should not be treated as proof of a newly changed local pronunciation. Shyamalaya and an association with Shyamala Devi appear in origin traditions, but the cited sources do not establish a dated sound-by-sound path from either to Shimla.",
+    "timeline": [
+      {
+        "era": "Origin traditions",
+        "name": "Shyamalaya / Shyamala",
+        "note": "Competing explanations connect the name to a blue-slate house or to the goddess Shyamala; these are origin accounts, not verified successive city names.",
+        "tag": "debated"
+      },
+      {
+        "era": "Colonial era",
+        "name": "Simla",
+        "note": "Common English spelling in records of the British summer capital."
+      },
+      {
+        "era": "Modern usage",
+        "name": "Shimla",
+        "note": "Current official English spelling of the Himachal Pradesh capital."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Shimla District · Town history",
+        "url": "https://hpshimla.nic.in/history/"
+      },
+      {
+        "label": "Census of India · Shimla district handbook",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/482/download/1576/DH_2011_0211_PART_A_DCHB_SHIMLA.pdf"
+      }
+    ]
+  },
+  {
+    "id": "coimbatore",
+    "name": "Coimbatore",
+    "state": "Tamil Nadu",
+    "region": "south",
+    "lat": 11.0168,
+    "lng": 76.9558,
+    "kind": "language",
+    "summary": "Coimbatore is the established English form, while Kovai remains a living Tamil short name. A district history cautiously connects the modern city with an earlier settlement called Kosampathur.",
+    "why": "The district's account says British administration used Coimbatore, and it explicitly records Kovai as the local Tamil name. Kongunadu describes the wider region, so it is not treated as a former name of the city.",
+    "phonetics": "Coimbatore and Kovai are parallel English and Tamil forms in current use, not a sequence in which one replaced the other. The district history says Kosampathur probably became the present Coimbatore, but does not document the intermediate pronunciations or a precise phonetic derivation.",
+    "timeline": [
+      {
+        "era": "Early settlement account",
+        "name": "Kosampathur",
+        "note": "District history describes this as a probable earlier settlement associated with the present city, rather than a proven direct rename.",
+        "tag": "debated"
+      },
+      {
+        "era": "British and modern English usage",
+        "name": "Coimbatore",
+        "note": "English administrative form that remains the city's official English name."
+      },
+      {
+        "era": "Continuing Tamil usage",
+        "name": "Kovai",
+        "note": "Local Tamil name used alongside Coimbatore today.",
+        "tag": "parallel"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Coimbatore District · About",
+        "url": "https://coimbatore.nic.in/about-district/"
+      },
+      {
+        "label": "Coimbatore District · History",
+        "url": "https://coimbatore.nic.in/history/"
+      }
+    ]
+  }
+]
